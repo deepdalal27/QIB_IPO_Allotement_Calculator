@@ -1,31 +1,221 @@
 {
-  "updated": "2026-11-30T19:48+05:30",
+  "updated": "2026-12-01T11:32+05:30",
   "source": "IPO Premium (www.ipopremium.in) + data/overrides.json",
   "health": {
-    "checked": "2026-11-30T19:48+05:30",
+    "checked": "2026-12-01T11:32+05:30",
     "ok": false,
     "problems": [
-      "Milestone Gears Ltd (Tentative Date): upcoming but missing issue_price, lot_size",
-      "Travelstack Tech Ltd (Tentative Date): upcoming but missing issue_price, lot_size",
-      "Tmc Transformers (India) Ltd.: upcoming but missing issue_price, lot_size",
-      "Travelstack Tech Ltd: upcoming but missing issue_price, lot_size"
+      "Milestone Gears Ltd (Tentative Date): upcoming but missing issue_price, lot_size"
     ],
     "counts": {
-      "open_sme": 1,
-      "open_main": 3,
+      "open_sme": 2,
+      "open_main": 1,
+      "upcoming_main": 13,
       "upcoming_sme": 3,
-      "upcoming_main": 14,
+      "closed_main": 3,
       "closed_sme": 1,
       "listed_sme": 18,
       "listed_main": 17
     },
     "list_pages_ok": 3,
     "list_rows": 30,
-    "details_ok": 28,
+    "details_ok": 29,
     "details_failed": [],
     "refreshed_off_list": 10
   },
   "ipos": {
+    "a-j-packaging": {
+      "slug": "a-j-packaging",
+      "first_seen": "2026-11-21T02:10+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd"
+      ],
+      "name": "A J Packaging Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "gmp": 20.0,
+      "price_band_low": 175.0,
+      "price_band_high": 180.0,
+      "open_date": "2026-12-01",
+      "close_date": "2026-12-03",
+      "listing_date": "2026-12-08",
+      "allotment_date": "2026-12-04",
+      "exchange": "NSE SME (Emerge)",
+      "site_status": "open",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "open",
+      "gmp_history": [
+        {
+          "at": "2026-11-21T02:10+05:30",
+          "gmp": 0.0
+        },
+        {
+          "at": "2026-11-23T15:10+05:30",
+          "gmp": 20.0
+        }
+      ],
+      "effective": {
+        "issue_price": 180.0,
+        "mf_demand_shares": null,
+        "lot_size": 800.0,
+        "net_qib_shares": 566400.0,
+        "qib_times": 10.91,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 800.0,
+      "anchor_shares": 840000.0,
+      "qib_shares_offered": 566400.0,
+      "subscription": {
+        "qib": {
+          "times": 10.91,
+          "shares_offered": 566400.0,
+          "shares_bid": 6178400.0,
+          "label": "QIB"
+        },
+        "nii": {
+          "times": 0.47,
+          "shares_offered": 432000.0,
+          "shares_bid": 204800.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 0.54,
+          "shares_offered": 288000.0,
+          "shares_bid": 156800.0,
+          "label": "bHNI"
+        },
+        "snii": {
+          "times": 0.33,
+          "shares_offered": 144000.0,
+          "shares_bid": 48000.0,
+          "label": "sHNI"
+        },
+        "total": {
+          "times": 3.47,
+          "shares_offered": 2009600.0,
+          "shares_bid": 6978400.0,
+          "label": "Total"
+        }
+      },
+      "qib_split_cr": {
+        "fii": 0.0
+      },
+      "subscription_history": [
+        {
+          "at": "2026-12-01T11:32+05:30",
+          "times": {
+            "qib": 10.91,
+            "nii": 0.47,
+            "bnii": 0.54,
+            "snii": 0.33,
+            "total": 3.47
+          }
+        }
+      ]
+    },
+    "matangi-rubber": {
+      "slug": "matangi-rubber",
+      "first_seen": "2026-11-23T15:10+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd"
+      ],
+      "name": "Matangi Rubber Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "gmp": 21.5,
+      "price_band_low": 163.0,
+      "price_band_high": 172.0,
+      "open_date": "2026-12-01",
+      "close_date": "2026-12-03",
+      "listing_date": "2026-12-08",
+      "lot_size": 87.0,
+      "allotment_date": "2026-12-04",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "qib_shares_offered": 1455401.0,
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "open",
+      "gmp_history": [
+        {
+          "at": "2026-11-23T15:10+05:30",
+          "gmp": 21.0
+        },
+        {
+          "at": "2026-11-23T19:03+05:30",
+          "gmp": 21.5
+        }
+      ],
+      "effective": {
+        "issue_price": 172.0,
+        "mf_demand_shares": null,
+        "lot_size": 87.0,
+        "net_qib_shares": 1455401.0,
+        "qib_times": 10.5,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "anchor_shares": 2183090.0,
+      "subscription": {
+        "qib": {
+          "times": 10.5,
+          "shares_offered": 1455401.0,
+          "shares_bid": 15281550.0,
+          "label": "QIBs"
+        },
+        "nii": {
+          "times": 1.94,
+          "shares_offered": 1091547.0,
+          "shares_bid": 2120190.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 1.61,
+          "shares_offered": 727698.0,
+          "shares_bid": 1171890.0,
+          "label": "HNIs 10+"
+        },
+        "snii": {
+          "times": 2.61,
+          "shares_offered": 363849.0,
+          "shares_bid": 948300.0,
+          "label": "HNIs 2+"
+        },
+        "retail": {
+          "times": 2.39,
+          "shares_offered": 2546943.0,
+          "shares_bid": 6084519.0,
+          "label": "Retail"
+        },
+        "total": {
+          "times": 4.61,
+          "shares_offered": 5093891.0,
+          "shares_bid": 23486259.0,
+          "label": "Total"
+        }
+      },
+      "qib_split_cr": {
+        "fii": 0.0,
+        "dii": 0.0,
+        "mf": 0.0,
+        "others": 262.84
+      },
+      "subscription_history": [
+        {
+          "at": "2026-12-01T11:32+05:30",
+          "times": {
+            "qib": 10.5,
+            "nii": 1.94,
+            "bnii": 1.61,
+            "snii": 2.61,
+            "retail": 2.39,
+            "total": 4.61
+          }
+        }
+      ]
+    },
     "airpro-technology-india": {
       "slug": "airpro-technology-india",
       "first_seen": "2026-11-24T17:03+05:30",
@@ -46,7 +236,7 @@
       "allotment_date": "2026-12-02",
       "exchange": "NSE SME",
       "site_status": "open",
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "open",
       "gmp_history": [
         {
@@ -63,6 +253,542 @@
         "listing_price": null,
         "valid_demand_shares": null
       }
+    },
+    "milestone-gears-tentative-date": {
+      "slug": "milestone-gears-tentative-date",
+      "first_seen": "2026-11-24T06:41+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd"
+      ],
+      "name": "Milestone Gears Ltd (Tentative Date)",
+      "url": "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "gmp": 0.0,
+      "price_band_low": 0.0,
+      "price_band_high": 0.0,
+      "open_date": "2026-12-08",
+      "close_date": "2026-12-10",
+      "listing_date": "2026-12-15",
+      "allotment_date": "2026-12-11",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "gmp_history": [
+        {
+          "at": "2026-11-24T06:41+05:30",
+          "gmp": 0.0
+        }
+      ],
+      "effective": {
+        "issue_price": 0.0,
+        "mf_demand_shares": null,
+        "lot_size": null,
+        "net_qib_shares": null,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "shreyas-fabtech": {
+      "slug": "shreyas-fabtech",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd"
+      ],
+      "name": "Shreyas Fabtech Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "price_band_low": 66.0,
+      "price_band_high": 70.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "listing_date": "2026-12-14",
+      "lot_size": 2000.0,
+      "allotment_date": "2026-12-10",
+      "exchange": "NSE SME",
+      "site_status": "upcoming",
+      "anchor_shares": 1638000.0,
+      "qib_shares_offered": 1092000.0,
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 70.0,
+        "mf_demand_shares": null,
+        "lot_size": 2000.0,
+        "net_qib_shares": 1092000.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "integris-medtech-tentative-dates": {
+      "slug": "integris-medtech-tentative-dates",
+      "first_seen": "2026-11-28T14:52+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
+      ],
+      "name": "Integris Medtech Ltd (Tentative Dates)",
+      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "price_band_low": 450.0,
+      "price_band_high": 473.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-28T14:52+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 473.0,
+        "mf_demand_shares": null,
+        "lot_size": 31.0,
+        "net_qib_shares": 17641691.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 31.0,
+      "qib_shares_offered": 17641691.0
+    },
+    "travelstack-tech-tentative-date": {
+      "slug": "travelstack-tech-tentative-date",
+      "first_seen": "2026-11-27T18:31+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd"
+      ],
+      "name": "Travelstack Tech Ltd (Tentative Date)",
+      "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "price_band_low": 166.0,
+      "price_band_high": 175.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-29T14:49+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 175.0,
+        "mf_demand_shares": null,
+        "lot_size": 85.0,
+        "net_qib_shares": 28399356.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 85.0,
+      "qib_shares_offered": 28399356.0
+    },
+    "integris-medtech-tentative-price-lot": {
+      "slug": "integris-medtech-tentative-price-lot",
+      "first_seen": "2026-11-29T14:49+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
+      ],
+      "name": "Integris Medtech Ltd (Tentative Price & Lot)",
+      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "price_band_low": 450.0,
+      "price_band_high": 473.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "lot_size": 31.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-29T14:49+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 473.0,
+        "mf_demand_shares": null,
+        "lot_size": 31.0,
+        "net_qib_shares": 17641691.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 17641691.0
+    },
+    "tmc-transformers-india": {
+      "slug": "tmc-transformers-india",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1459/tmc-transformers"
+      ],
+      "name": "Tmc Transformers (India) Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "price_band_low": 611.0,
+      "price_band_high": 642.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 642.0,
+        "mf_demand_shares": null,
+        "lot_size": 23.0,
+        "net_qib_shares": 6401868.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 23.0,
+      "qib_shares_offered": 6401868.0
+    },
+    "integris-medtech": {
+      "slug": "integris-medtech",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
+      ],
+      "name": "Integris Medtech Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "price_band_low": 450.0,
+      "price_band_high": 473.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "lot_size": 31.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "qib_shares_offered": 17641691.0,
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 473.0,
+        "mf_demand_shares": null,
+        "lot_size": 31.0,
+        "net_qib_shares": 17641691.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "travelstack-tech": {
+      "slug": "travelstack-tech",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd"
+      ],
+      "name": "Travelstack Tech Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "price_band_low": 166.0,
+      "price_band_high": 175.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 175.0,
+        "mf_demand_shares": null,
+        "lot_size": 85.0,
+        "net_qib_shares": 28399356.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 85.0,
+      "qib_shares_offered": 28399356.0
+    },
+    "shree-balajee-tapes-packaging": {
+      "slug": "shree-balajee-tapes-packaging",
+      "first_seen": "2026-12-01T11:32+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd"
+      ],
+      "name": "Shree Balajee Tapes & Packaging Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "price_band_low": 114.0,
+      "price_band_high": 114.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "listing_date": "2026-12-11",
+      "lot_size": 1200.0,
+      "allotment_date": "2026-12-09",
+      "exchange": "NSE SME",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 114.0,
+        "mf_demand_shares": null,
+        "lot_size": 1200.0,
+        "net_qib_shares": null,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "encube-ethicals-tentative-date": {
+      "slug": "encube-ethicals-tentative-date",
+      "first_seen": "2026-11-24T06:41+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
+      ],
+      "name": "Encube Ethicals Ltd. (Tentative Date)",
+      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "gmp": 0.0,
+      "price_band_low": 625.0,
+      "price_band_high": 657.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "listing_date": "2026-12-10",
+      "allotment_date": "2026-12-08",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-28T05:10+05:30",
+      "status": "upcoming",
+      "gmp_history": [
+        {
+          "at": "2026-11-24T06:41+05:30",
+          "gmp": 0.0
+        }
+      ],
+      "effective": {
+        "issue_price": 657.0,
+        "mf_demand_shares": null,
+        "lot_size": 22.0,
+        "net_qib_shares": 21476408.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 22.0,
+      "qib_shares_offered": 21476408.0
+    },
+    "vishwas-refoils-consumer": {
+      "slug": "vishwas-refoils-consumer",
+      "first_seen": "2026-11-27T15:34+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd"
+      ],
+      "name": "Vishwas Refoils & Consumer Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
+      "is_sme": true,
+      "exchange_tag": "BSE SME",
+      "price_band_low": 85.0,
+      "price_band_high": 90.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "listing_date": "2026-12-10",
+      "lot_size": 1600.0,
+      "allotment_date": "2026-12-08",
+      "exchange": "BSE SME",
+      "site_status": "upcoming",
+      "anchor_shares": 798400.0,
+      "qib_shares_offered": 532800.0,
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 90.0,
+        "mf_demand_shares": null,
+        "lot_size": 1600.0,
+        "net_qib_shares": 532800.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "encube-ethicals-tentative-date-price-lot": {
+      "slug": "encube-ethicals-tentative-date-price-lot",
+      "first_seen": "2026-11-28T14:52+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
+      ],
+      "name": "Encube Ethicals Ltd. (Tentative Date, Price & Lot )",
+      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "price_band_low": 625.0,
+      "price_band_high": 657.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "listing_date": "2026-12-10",
+      "lot_size": 22.0,
+      "allotment_date": "2026-12-08",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-28T14:52+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 657.0,
+        "mf_demand_shares": null,
+        "lot_size": 22.0,
+        "net_qib_shares": 21476408.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 21476408.0
+    },
+    "encube-ethicals-tentative-price-lot": {
+      "slug": "encube-ethicals-tentative-price-lot",
+      "first_seen": "2026-11-29T14:49+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
+      ],
+      "name": "Encube Ethicals Ltd. (Tentative Price & Lot )",
+      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "price_band_low": 625.0,
+      "price_band_high": 657.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "listing_date": "2026-12-10",
+      "lot_size": 22.0,
+      "allotment_date": "2026-12-08",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-11-29T14:49+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 657.0,
+        "mf_demand_shares": null,
+        "lot_size": 22.0,
+        "net_qib_shares": 21476408.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 21476408.0
+    },
+    "encube-ethicals": {
+      "slug": "encube-ethicals",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
+      ],
+      "name": "Encube Ethicals Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "price_band_low": 625.0,
+      "price_band_high": 657.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "listing_date": "2026-12-10",
+      "lot_size": 22.0,
+      "allotment_date": "2026-12-08",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "qib_shares_offered": 21476408.0,
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 657.0,
+        "mf_demand_shares": null,
+        "lot_size": 22.0,
+        "net_qib_shares": 21476408.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "monomark-engineering-india": {
+      "slug": "monomark-engineering-india",
+      "first_seen": "2026-11-22T14:12+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1451/monomark-engineering"
+      ],
+      "name": "Monomark Engineering (India) Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "gmp": 23.0,
+      "price_band_low": 60.0,
+      "price_band_high": 65.0,
+      "open_date": "2026-12-02",
+      "close_date": "2026-12-04",
+      "listing_date": "2026-12-09",
+      "allotment_date": "2026-12-07",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "gmp_history": [
+        {
+          "at": "2026-11-22T14:12+05:30",
+          "gmp": 0.0
+        },
+        {
+          "at": "2026-11-23T15:10+05:30",
+          "gmp": 23.0
+        }
+      ],
+      "effective": {
+        "issue_price": 65.0,
+        "mf_demand_shares": null,
+        "lot_size": 225.0,
+        "net_qib_shares": 13484700.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 225.0,
+      "qib_shares_offered": 13484700.0
+    },
+    "swara-baby-products": {
+      "slug": "swara-baby-products",
+      "first_seen": "2026-11-27T04:02+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd"
+      ],
+      "name": "Swara Baby Products Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-02",
+      "close_date": "2026-12-04",
+      "listing_date": "2026-12-09",
+      "price_band_low": 105.0,
+      "price_band_high": 111.0,
+      "allotment_date": "2026-12-07",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 111.0,
+        "mf_demand_shares": null,
+        "lot_size": 135.0,
+        "net_qib_shares": 35979729.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 135.0,
+      "qib_shares_offered": 35979729.0
     },
     "foodlink-f-b-holdings-india-tentative-date-price-lot": {
       "slug": "foodlink-f-b-holdings-india-tentative-date-price-lot",
@@ -85,7 +811,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "last_seen": "2026-11-19T17:33+05:30",
-      "status": "open",
+      "status": "closed",
       "gmp_history": [
         {
           "at": "2026-11-17T15:11+05:30",
@@ -256,7 +982,53 @@
             "total": 3.11
           }
         }
-      ]
+      ],
+      "final_subscription": {
+        "qib": {
+          "times": 1.77,
+          "shares_offered": 5666321.0,
+          "shares_bid": 10012470.0,
+          "label": "QIBs"
+        },
+        "nii": {
+          "times": 2.98,
+          "shares_offered": 2833161.0,
+          "shares_bid": 8433048.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 2.81,
+          "shares_offered": 1888774.0,
+          "shares_bid": 5301270.0,
+          "label": "HNIs 10+"
+        },
+        "snii": {
+          "times": 3.32,
+          "shares_offered": 944387.0,
+          "shares_bid": 3131778.0,
+          "label": "HNIs 2+"
+        },
+        "retail": {
+          "times": 7.31,
+          "shares_offered": 1888774.0,
+          "shares_bid": 13811382.0,
+          "label": "Retail"
+        },
+        "total": {
+          "times": 3.11,
+          "shares_offered": 10388256.0,
+          "shares_bid": 32256900.0,
+          "label": "Total"
+        }
+      },
+      "final_net_qib_shares": 5666321.0,
+      "final_qib_split_cr": {
+        "fii": 110.54,
+        "dii": 0.0,
+        "mf": 28.5,
+        "others": 52.2
+      },
+      "final_captured_at": "2026-12-01T11:32+05:30"
     },
     "foodlink-f-b-holdings-india-tentative-price-lot": {
       "slug": "foodlink-f-b-holdings-india-tentative-price-lot",
@@ -279,7 +1051,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "last_seen": "2026-11-22T14:12+05:30",
-      "status": "open",
+      "status": "closed",
       "gmp_history": [
         {
           "at": "2026-11-20T02:25+05:30",
@@ -442,7 +1214,53 @@
             "total": 3.11
           }
         }
-      ]
+      ],
+      "final_subscription": {
+        "qib": {
+          "times": 1.77,
+          "shares_offered": 5666321.0,
+          "shares_bid": 10012470.0,
+          "label": "QIBs"
+        },
+        "nii": {
+          "times": 2.98,
+          "shares_offered": 2833161.0,
+          "shares_bid": 8433048.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 2.81,
+          "shares_offered": 1888774.0,
+          "shares_bid": 5301270.0,
+          "label": "HNIs 10+"
+        },
+        "snii": {
+          "times": 3.32,
+          "shares_offered": 944387.0,
+          "shares_bid": 3131778.0,
+          "label": "HNIs 2+"
+        },
+        "retail": {
+          "times": 7.31,
+          "shares_offered": 1888774.0,
+          "shares_bid": 13811382.0,
+          "label": "Retail"
+        },
+        "total": {
+          "times": 3.11,
+          "shares_offered": 10388256.0,
+          "shares_bid": 32256900.0,
+          "label": "Total"
+        }
+      },
+      "final_net_qib_shares": 5666321.0,
+      "final_qib_split_cr": {
+        "fii": 110.54,
+        "dii": 0.0,
+        "mf": 28.5,
+        "others": 52.2
+      },
+      "final_captured_at": "2026-12-01T11:32+05:30"
     },
     "foodlink-f-b-holdings-india": {
       "slug": "foodlink-f-b-holdings-india",
@@ -465,8 +1283,8 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "qib_shares_offered": 5666321.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "open",
+      "last_seen": "2026-12-01T11:32+05:30",
+      "status": "closed",
       "gmp_history": [
         {
           "at": "2026-11-23T15:10+05:30",
@@ -628,594 +1446,53 @@
             "total": 3.11
           }
         }
-      ]
-    },
-    "shreyas-fabtech": {
-      "slug": "shreyas-fabtech",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd"
       ],
-      "name": "Shreyas Fabtech Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
-      "is_sme": true,
-      "exchange_tag": "NSE SME",
-      "price_band_low": 66.0,
-      "price_band_high": 70.0,
-      "open_date": "2026-12-07",
-      "close_date": "2026-12-09",
-      "listing_date": "2026-12-14",
-      "lot_size": 2000.0,
-      "allotment_date": "2026-12-10",
-      "exchange": "NSE SME",
-      "site_status": "upcoming",
-      "anchor_shares": 1638000.0,
-      "qib_shares_offered": 1092000.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 70.0,
-        "mf_demand_shares": null,
-        "lot_size": 2000.0,
-        "net_qib_shares": 1092000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "integris-medtech-tentative-dates": {
-      "slug": "integris-medtech-tentative-dates",
-      "first_seen": "2026-11-28T14:52+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
-      ],
-      "name": "Integris Medtech Ltd (Tentative Dates)",
-      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "price_band_low": 450.0,
-      "price_band_high": 473.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-28T14:52+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 473.0,
-        "mf_demand_shares": null,
-        "lot_size": 31.0,
-        "net_qib_shares": 17641691.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 31.0,
-      "qib_shares_offered": 17641691.0
-    },
-    "milestone-gears-tentative-date": {
-      "slug": "milestone-gears-tentative-date",
-      "first_seen": "2026-11-24T06:41+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd"
-      ],
-      "name": "Milestone Gears Ltd (Tentative Date)",
-      "url": "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "gmp": 0.0,
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "gmp_history": [
-        {
-          "at": "2026-11-24T06:41+05:30",
-          "gmp": 0.0
-        }
-      ],
-      "effective": {
-        "issue_price": 0.0,
-        "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "travelstack-tech-tentative-date": {
-      "slug": "travelstack-tech-tentative-date",
-      "first_seen": "2026-11-27T18:31+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd"
-      ],
-      "name": "Travelstack Tech Ltd (Tentative Date)",
-      "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-29T14:49+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 0.0,
-        "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "integris-medtech-tentative-price-lot": {
-      "slug": "integris-medtech-tentative-price-lot",
-      "first_seen": "2026-11-29T14:49+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
-      ],
-      "name": "Integris Medtech Ltd (Tentative Price & Lot)",
-      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "price_band_low": 450.0,
-      "price_band_high": 473.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "lot_size": 31.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-29T14:49+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 473.0,
-        "mf_demand_shares": null,
-        "lot_size": 31.0,
-        "net_qib_shares": 17641691.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "qib_shares_offered": 17641691.0
-    },
-    "tmc-transformers-india": {
-      "slug": "tmc-transformers-india",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1459/tmc-transformers"
-      ],
-      "name": "Tmc Transformers (India) Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 0.0,
-        "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "integris-medtech": {
-      "slug": "integris-medtech",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd"
-      ],
-      "name": "Integris Medtech Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "price_band_low": 450.0,
-      "price_band_high": 473.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "lot_size": 31.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "qib_shares_offered": 17641691.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 473.0,
-        "mf_demand_shares": null,
-        "lot_size": 31.0,
-        "net_qib_shares": 17641691.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "travelstack-tech": {
-      "slug": "travelstack-tech",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd"
-      ],
-      "name": "Travelstack Tech Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "listing_date": "2026-12-11",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
-      "allotment_date": "2026-12-09",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 0.0,
-        "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "encube-ethicals-tentative-date": {
-      "slug": "encube-ethicals-tentative-date",
-      "first_seen": "2026-11-24T06:41+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
-      ],
-      "name": "Encube Ethicals Ltd. (Tentative Date)",
-      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "gmp": 0.0,
-      "price_band_low": 625.0,
-      "price_band_high": 657.0,
-      "open_date": "2026-12-03",
-      "close_date": "2026-12-07",
-      "listing_date": "2026-12-10",
-      "allotment_date": "2026-12-08",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-28T05:10+05:30",
-      "status": "upcoming",
-      "gmp_history": [
-        {
-          "at": "2026-11-24T06:41+05:30",
-          "gmp": 0.0
-        }
-      ],
-      "effective": {
-        "issue_price": 657.0,
-        "mf_demand_shares": null,
-        "lot_size": 22.0,
-        "net_qib_shares": 21476408.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 22.0,
-      "qib_shares_offered": 21476408.0
-    },
-    "vishwas-refoils-consumer": {
-      "slug": "vishwas-refoils-consumer",
-      "first_seen": "2026-11-27T15:34+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd"
-      ],
-      "name": "Vishwas Refoils & Consumer Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
-      "is_sme": true,
-      "exchange_tag": "BSE SME",
-      "price_band_low": 85.0,
-      "price_band_high": 90.0,
-      "open_date": "2026-12-03",
-      "close_date": "2026-12-07",
-      "listing_date": "2026-12-10",
-      "lot_size": 1600.0,
-      "allotment_date": "2026-12-08",
-      "exchange": "BSE SME",
-      "site_status": "upcoming",
-      "anchor_shares": 798400.0,
-      "qib_shares_offered": 532800.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 90.0,
-        "mf_demand_shares": null,
-        "lot_size": 1600.0,
-        "net_qib_shares": 532800.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "encube-ethicals-tentative-date-price-lot": {
-      "slug": "encube-ethicals-tentative-date-price-lot",
-      "first_seen": "2026-11-28T14:52+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
-      ],
-      "name": "Encube Ethicals Ltd. (Tentative Date, Price & Lot )",
-      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "price_band_low": 625.0,
-      "price_band_high": 657.0,
-      "open_date": "2026-12-03",
-      "close_date": "2026-12-07",
-      "listing_date": "2026-12-10",
-      "lot_size": 22.0,
-      "allotment_date": "2026-12-08",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-28T14:52+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 657.0,
-        "mf_demand_shares": null,
-        "lot_size": 22.0,
-        "net_qib_shares": 21476408.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "qib_shares_offered": 21476408.0
-    },
-    "encube-ethicals-tentative-price-lot": {
-      "slug": "encube-ethicals-tentative-price-lot",
-      "first_seen": "2026-11-29T14:49+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
-      ],
-      "name": "Encube Ethicals Ltd. (Tentative Price & Lot )",
-      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "price_band_low": 625.0,
-      "price_band_high": 657.0,
-      "open_date": "2026-12-03",
-      "close_date": "2026-12-07",
-      "listing_date": "2026-12-10",
-      "lot_size": 22.0,
-      "allotment_date": "2026-12-08",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-29T14:49+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 657.0,
-        "mf_demand_shares": null,
-        "lot_size": 22.0,
-        "net_qib_shares": 21476408.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "qib_shares_offered": 21476408.0
-    },
-    "encube-ethicals": {
-      "slug": "encube-ethicals",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd"
-      ],
-      "name": "Encube Ethicals Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "price_band_low": 625.0,
-      "price_band_high": 657.0,
-      "open_date": "2026-12-03",
-      "close_date": "2026-12-07",
-      "listing_date": "2026-12-10",
-      "lot_size": 22.0,
-      "allotment_date": "2026-12-08",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "qib_shares_offered": 21476408.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 657.0,
-        "mf_demand_shares": null,
-        "lot_size": 22.0,
-        "net_qib_shares": 21476408.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "monomark-engineering-india": {
-      "slug": "monomark-engineering-india",
-      "first_seen": "2026-11-22T14:12+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1451/monomark-engineering"
-      ],
-      "name": "Monomark Engineering (India) Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "gmp": 23.0,
-      "price_band_low": 60.0,
-      "price_band_high": 65.0,
-      "open_date": "2026-12-02",
-      "close_date": "2026-12-04",
-      "listing_date": "2026-12-09",
-      "allotment_date": "2026-12-07",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "gmp_history": [
-        {
-          "at": "2026-11-22T14:12+05:30",
-          "gmp": 0.0
+      "final_subscription": {
+        "qib": {
+          "times": 1.77,
+          "shares_offered": 5666321.0,
+          "shares_bid": 10012470.0,
+          "label": "QIBs"
         },
-        {
-          "at": "2026-11-23T15:10+05:30",
-          "gmp": 23.0
-        }
-      ],
-      "effective": {
-        "issue_price": 65.0,
-        "mf_demand_shares": null,
-        "lot_size": 225.0,
-        "net_qib_shares": 13484700.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 225.0,
-      "qib_shares_offered": 13484700.0
-    },
-    "swara-baby-products": {
-      "slug": "swara-baby-products",
-      "first_seen": "2026-11-27T04:02+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd"
-      ],
-      "name": "Swara Baby Products Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "open_date": "2026-12-02",
-      "close_date": "2026-12-04",
-      "listing_date": "2026-12-09",
-      "price_band_low": 105.0,
-      "price_band_high": 111.0,
-      "allotment_date": "2026-12-07",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 111.0,
-        "mf_demand_shares": null,
-        "lot_size": 135.0,
-        "net_qib_shares": 35979729.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 135.0,
-      "qib_shares_offered": 35979729.0
-    },
-    "a-j-packaging": {
-      "slug": "a-j-packaging",
-      "first_seen": "2026-11-21T02:10+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd"
-      ],
-      "name": "A J Packaging Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd",
-      "is_sme": true,
-      "exchange_tag": "NSE SME",
-      "gmp": 20.0,
-      "price_band_low": 175.0,
-      "price_band_high": 180.0,
-      "open_date": "2026-12-01",
-      "close_date": "2026-12-03",
-      "listing_date": "2026-12-08",
-      "allotment_date": "2026-12-04",
-      "exchange": "NSE SME (Emerge)",
-      "site_status": "upcoming",
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "gmp_history": [
-        {
-          "at": "2026-11-21T02:10+05:30",
-          "gmp": 0.0
+        "nii": {
+          "times": 2.98,
+          "shares_offered": 2833161.0,
+          "shares_bid": 8433048.0,
+          "label": "HNIs"
         },
-        {
-          "at": "2026-11-23T15:10+05:30",
-          "gmp": 20.0
-        }
-      ],
-      "effective": {
-        "issue_price": 180.0,
-        "mf_demand_shares": null,
-        "lot_size": 800.0,
-        "net_qib_shares": 566400.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 800.0,
-      "anchor_shares": 840000.0,
-      "qib_shares_offered": 566400.0
-    },
-    "matangi-rubber": {
-      "slug": "matangi-rubber",
-      "first_seen": "2026-11-23T15:10+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd"
-      ],
-      "name": "Matangi Rubber Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "gmp": 21.5,
-      "price_band_low": 163.0,
-      "price_band_high": 172.0,
-      "open_date": "2026-12-01",
-      "close_date": "2026-12-03",
-      "listing_date": "2026-12-08",
-      "lot_size": 87.0,
-      "allotment_date": "2026-12-04",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "qib_shares_offered": 1455401.0,
-      "last_seen": "2026-11-30T19:48+05:30",
-      "status": "upcoming",
-      "gmp_history": [
-        {
-          "at": "2026-11-23T15:10+05:30",
-          "gmp": 21.0
+        "bnii": {
+          "times": 2.81,
+          "shares_offered": 1888774.0,
+          "shares_bid": 5301270.0,
+          "label": "HNIs 10+"
         },
-        {
-          "at": "2026-11-23T19:03+05:30",
-          "gmp": 21.5
+        "snii": {
+          "times": 3.32,
+          "shares_offered": 944387.0,
+          "shares_bid": 3131778.0,
+          "label": "HNIs 2+"
+        },
+        "retail": {
+          "times": 7.31,
+          "shares_offered": 1888774.0,
+          "shares_bid": 13811382.0,
+          "label": "Retail"
+        },
+        "total": {
+          "times": 3.11,
+          "shares_offered": 10388256.0,
+          "shares_bid": 32256900.0,
+          "label": "Total"
         }
-      ],
-      "effective": {
-        "issue_price": 172.0,
-        "mf_demand_shares": null,
-        "lot_size": 87.0,
-        "net_qib_shares": 1455401.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
       },
-      "anchor_shares": 2183090.0
+      "final_net_qib_shares": 5666321.0,
+      "final_qib_split_cr": {
+        "fii": 110.54,
+        "dii": 0.0,
+        "mf": 28.5,
+        "others": 52.2
+      },
+      "final_captured_at": "2026-12-01T11:32+05:30"
     },
     "shree-siddhivinayak-greentech-industries": {
       "slug": "shree-siddhivinayak-greentech-industries",
@@ -1238,7 +1515,7 @@
       "exchange": "NSE SME (Emerge)",
       "site_status": "closed",
       "qib_shares_offered": 66000.0,
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "closed",
       "gmp_history": [
         {
@@ -1420,7 +1697,7 @@
       "final_qib_split_cr": {
         "fii": 0.0
       },
-      "final_captured_at": "2026-11-30T19:48+05:30"
+      "final_captured_at": "2026-12-01T11:32+05:30"
     },
     "watrana-rentals": {
       "slug": "watrana-rentals",
@@ -1444,7 +1721,7 @@
       "site_status": "listed",
       "anchor_shares": 1386000.0,
       "qib_shares_offered": 936000.0,
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -1678,7 +1955,7 @@
       "allotment_date": "2026-11-25",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -2647,7 +2924,7 @@
       "exchange": "NSE,BSE",
       "site_status": "listed",
       "qib_shares_offered": 3332473.0,
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -2953,7 +3230,7 @@
       "is_sme": true,
       "gmp": 1.0,
       "exchange": "NSE SME (Emerge)",
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 94.0,
@@ -3206,7 +3483,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 120.0,
@@ -3417,7 +3694,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 158.0,
@@ -3628,7 +3905,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 200.0,
@@ -3820,7 +4097,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 105.0,
@@ -3996,7 +4273,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 66.0,
@@ -4217,7 +4494,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 82.0,
@@ -4379,7 +4656,7 @@
       "is_sme": true,
       "gmp": 1.0,
       "exchange": "BSE SME",
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 203.0,
@@ -4456,7 +4733,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 80.0,
@@ -4592,7 +4869,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 162.0,
@@ -4755,7 +5032,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 330.0,
@@ -4922,7 +5199,7 @@
           "label": "Total"
         }
       },
-      "last_seen": "2026-11-30T19:48+05:30",
+      "last_seen": "2026-12-01T11:32+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 150.0,
