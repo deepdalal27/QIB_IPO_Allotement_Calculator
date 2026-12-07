@@ -1,25 +1,21 @@
 {
-  "updated": "2026-12-06T14:54+05:30",
+  "updated": "2026-12-07T15:58+05:30",
   "source": "IPO Premium (www.ipopremium.in) + data/overrides.json",
   "health": {
-    "checked": "2026-12-06T14:54+05:30",
+    "checked": "2026-12-07T15:58+05:30",
     "ok": false,
     "problems": [
       "Integris Medtech Ltd (Tentative Dates): open but missing qib_times",
       "Integris Medtech Ltd (Tentative Price & Lot): open but missing qib_times",
       "Tmc Transformers (India) Ltd.: open but missing qib_times",
       "Integris Medtech Ltd: open but missing qib_times",
-      "Lalbaba Engineering Ltd. (Tentative dates): upcoming but missing issue_price, lot_size",
-      "Social Worth Technologies Ltd (Fibe) (Tentative Dates): upcoming but missing issue_price, lot_size",
-      "Lalbaba Engineering Ltd.: upcoming but missing issue_price, lot_size",
-      "Social Worth Technologies Ltd (Fibe): upcoming but missing issue_price, lot_size",
-      "Oravel Stays Ltd. (OYO) (Tentative Date): upcoming but missing issue_price, lot_size"
+      "Atomberg Technologies Ltd: upcoming but missing issue_price, lot_size"
     ],
     "counts": {
-      "open_main": 10,
-      "open_sme": 2,
-      "upcoming_main": 11,
-      "upcoming_sme": 6,
+      "open_sme": 5,
+      "open_main": 11,
+      "upcoming_main": 12,
+      "upcoming_sme": 3,
       "closed_main": 3,
       "closed_sme": 1,
       "listed_sme": 20,
@@ -27,11 +23,288 @@
     },
     "list_pages_ok": 3,
     "list_rows": 30,
-    "details_ok": 44,
+    "details_ok": 43,
     "details_failed": [],
-    "refreshed_off_list": 14
+    "refreshed_off_list": 13
   },
   "ipos": {
+    "shreyas-fabtech": {
+      "slug": "shreyas-fabtech",
+      "first_seen": "2026-11-30T15:59+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd"
+      ],
+      "name": "Shreyas Fabtech Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "price_band_low": 66.0,
+      "price_band_high": 70.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "listing_date": "2026-12-14",
+      "lot_size": 2000.0,
+      "allotment_date": "2026-12-10",
+      "exchange": "NSE SME (Emerge)",
+      "site_status": "open",
+      "anchor_shares": 1638000.0,
+      "qib_shares_offered": 1092000.0,
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 70.0,
+        "mf_demand_shares": null,
+        "lot_size": 2000.0,
+        "net_qib_shares": 1092000.0,
+        "qib_times": 3.52,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "subscription": {
+        "qib": {
+          "times": 3.52,
+          "shares_offered": 1092000.0,
+          "shares_bid": 3844000.0,
+          "label": "QIB"
+        },
+        "nii": {
+          "times": 4.29,
+          "shares_offered": 828000.0,
+          "shares_bid": 3552000.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 6.17,
+          "shares_offered": 552000.0,
+          "shares_bid": 3408000.0,
+          "label": "bHNI"
+        },
+        "snii": {
+          "times": 0.52,
+          "shares_offered": 276000.0,
+          "shares_bid": 144000.0,
+          "label": "sHNI"
+        },
+        "total": {
+          "times": 1.97,
+          "shares_offered": 3844000.0,
+          "shares_bid": 7572000.0,
+          "label": "Total"
+        }
+      },
+      "qib_split_cr": {
+        "fii": 0.0
+      },
+      "subscription_history": [
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 3.52,
+            "nii": 4.29,
+            "bnii": 6.17,
+            "snii": 0.52,
+            "total": 1.97
+          }
+        }
+      ]
+    },
+    "gujarat-victory-forging": {
+      "slug": "gujarat-victory-forging",
+      "first_seen": "2026-12-01T23:32+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd"
+      ],
+      "name": "Gujarat Victory Forging Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "listing_date": "2026-12-14",
+      "price_band_low": 142.0,
+      "price_band_high": 152.0,
+      "allotment_date": "2026-12-10",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 152.0,
+        "mf_demand_shares": null,
+        "lot_size": 98.0,
+        "net_qib_shares": 3700000.0,
+        "qib_times": 0.71,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 98.0,
+      "qib_shares_offered": 3700000.0,
+      "anchor_shares": 5550000.0,
+      "subscription": {
+        "qib": {
+          "times": 0.71,
+          "shares_offered": 3700000.0,
+          "shares_bid": 2632868.0,
+          "label": "QIBs"
+        },
+        "nii": {
+          "times": 0.85,
+          "shares_offered": 2775000.0,
+          "shares_bid": 2367582.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 0.93,
+          "shares_offered": 1850000.0,
+          "shares_bid": 1713040.0,
+          "label": "HNIs 10+"
+        },
+        "snii": {
+          "times": 0.71,
+          "shares_offered": 925000.0,
+          "shares_bid": 654542.0,
+          "label": "HNIs 2+"
+        },
+        "retail": {
+          "times": 0.44,
+          "shares_offered": 6475000.0,
+          "shares_bid": 2847978.0,
+          "label": "Retail"
+        },
+        "total": {
+          "times": 0.61,
+          "shares_offered": 12950000.0,
+          "shares_bid": 7848428.0,
+          "label": "Total"
+        }
+      },
+      "qib_split_cr": {
+        "fii": 40.0,
+        "dii": 0.0,
+        "mf": 0.0,
+        "others": 0.02
+      },
+      "subscription_history": [
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.71,
+            "nii": 0.85,
+            "bnii": 0.93,
+            "snii": 0.71,
+            "retail": 0.44,
+            "total": 0.61
+          }
+        }
+      ]
+    },
+    "yogiraj-powertech": {
+      "slug": "yogiraj-powertech",
+      "first_seen": "2026-12-02T18:44+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd"
+      ],
+      "name": "Yogiraj Powertech Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "price_band_low": 81.0,
+      "price_band_high": 81.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "listing_date": "2026-12-14",
+      "lot_size": 1600.0,
+      "allotment_date": "2026-12-10",
+      "exchange": "NSE SME",
+      "site_status": "open",
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 81.0,
+        "mf_demand_shares": null,
+        "lot_size": 1600.0,
+        "net_qib_shares": null,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "cloud-interiors": {
+      "slug": "cloud-interiors",
+      "first_seen": "2026-12-02T18:44+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd"
+      ],
+      "name": "Cloud Interiors Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
+      "is_sme": true,
+      "exchange_tag": "BSE SME",
+      "price_band_low": 64.0,
+      "price_band_high": 66.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "listing_date": "2026-12-14",
+      "lot_size": 2000.0,
+      "allotment_date": "2026-12-10",
+      "exchange": "BSE SME",
+      "site_status": "open",
+      "qib_shares_offered": 62000.0,
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 66.0,
+        "mf_demand_shares": null,
+        "lot_size": 2000.0,
+        "net_qib_shares": 62000.0,
+        "qib_times": 9.74,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "subscription": {
+        "qib": {
+          "times": 9.74,
+          "shares_offered": 62000.0,
+          "shares_bid": 604000.0,
+          "label": "QIBs"
+        },
+        "nii": {
+          "times": 5.2,
+          "shares_offered": 1548000.0,
+          "shares_bid": 8054000.0,
+          "label": "HNIs"
+        },
+        "bnii": {
+          "times": 6.75,
+          "shares_offered": 1032000.0,
+          "shares_bid": 6964000.0,
+          "label": "bHNI"
+        },
+        "snii": {
+          "times": 2.11,
+          "shares_offered": 516000.0,
+          "shares_bid": 1090000.0,
+          "label": "sHNI"
+        },
+        "total": {
+          "times": 1.42,
+          "shares_offered": 6194000.0,
+          "shares_bid": 8782000.0,
+          "label": "Total"
+        }
+      },
+      "subscription_history": [
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 9.74,
+            "nii": 5.2,
+            "bnii": 6.75,
+            "snii": 2.11,
+            "total": 1.42
+          }
+        }
+      ]
+    },
     "integris-medtech-tentative-dates": {
       "slug": "integris-medtech-tentative-dates",
       "first_seen": "2026-11-28T14:52+05:30",
@@ -68,43 +341,43 @@
         "qib": {
           "times": 0.0,
           "shares_offered": 7056676.0,
-          "shares_bid": 434.0,
+          "shares_bid": 23684.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.07,
+          "times": 0.25,
           "shares_offered": 3528338.0,
-          "shares_bid": 253704.0,
+          "shares_bid": 898380.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.05,
+          "times": 0.22,
           "shares_offered": 2352226.0,
-          "shares_bid": 119877.0,
+          "shares_bid": 510632.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.11,
+          "times": 0.33,
           "shares_offered": 1176112.0,
-          "shares_bid": 133827.0,
+          "shares_bid": 387748.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.33,
+          "times": 0.74,
           "shares_offered": 2352225.0,
-          "shares_bid": 778751.0,
+          "shares_bid": 1732466.0,
           "label": "Retail"
         },
         "total": {
-          "times": 0.08,
+          "times": 0.21,
           "shares_offered": 12937239.0,
-          "shares_bid": 1032889.0,
+          "shares_bid": 2654530.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 0.0,
-        "dii": 0.0,
+        "fii": 1.0,
+        "dii": 0.1,
         "mf": 0.0,
         "others": 0.02
       },
@@ -129,6 +402,17 @@
             "snii": 0.11,
             "retail": 0.33,
             "total": 0.08
+          }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.0,
+            "nii": 0.25,
+            "bnii": 0.22,
+            "snii": 0.33,
+            "retail": 0.74,
+            "total": 0.21
           }
         }
       ]
@@ -158,7 +442,7 @@
         "mf_demand_shares": 1562857,
         "lot_size": 85.0,
         "net_qib_shares": 11359743.0,
-        "qib_times": 0.24,
+        "qib_times": 0.34,
         "listing_price": null,
         "valid_demand_shares": null
       },
@@ -167,44 +451,44 @@
       "anchor_shares": 17039613.0,
       "subscription": {
         "qib": {
-          "times": 0.24,
+          "times": 0.34,
           "shares_offered": 11359743.0,
-          "shares_bid": 2771085.0,
+          "shares_bid": 3913995.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.01,
+          "times": 0.02,
           "shares_offered": 5679871.0,
-          "shares_bid": 31110.0,
+          "shares_bid": 100980.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.0,
+          "times": 0.01,
           "shares_offered": 3786581.0,
-          "shares_bid": 17510.0,
+          "shares_bid": 29240.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.01,
+          "times": 0.04,
           "shares_offered": 1893290.0,
-          "shares_bid": 13600.0,
+          "shares_bid": 71740.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.09,
+          "times": 0.23,
           "shares_offered": 3786581.0,
-          "shares_bid": 355640.0,
+          "shares_bid": 868105.0,
           "label": "Retail"
         },
         "total": {
-          "times": 0.15,
+          "times": 0.23,
           "shares_offered": 20826195.0,
-          "shares_bid": 3157835.0,
+          "shares_bid": 4883080.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 6.55,
+        "fii": 26.55,
         "dii": 0.0,
         "mf": 27.35,
         "others": 14.59
@@ -230,6 +514,17 @@
             "snii": 0.01,
             "retail": 0.09,
             "total": 0.15
+          }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.34,
+            "nii": 0.02,
+            "bnii": 0.01,
+            "snii": 0.04,
+            "retail": 0.23,
+            "total": 0.23
           }
         }
       ]
@@ -270,43 +565,43 @@
         "qib": {
           "times": 0.0,
           "shares_offered": 7056676.0,
-          "shares_bid": 434.0,
+          "shares_bid": 23684.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.07,
+          "times": 0.25,
           "shares_offered": 3528338.0,
-          "shares_bid": 253704.0,
+          "shares_bid": 898380.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.05,
+          "times": 0.22,
           "shares_offered": 2352226.0,
-          "shares_bid": 119877.0,
+          "shares_bid": 510632.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.11,
+          "times": 0.33,
           "shares_offered": 1176112.0,
-          "shares_bid": 133827.0,
+          "shares_bid": 387748.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.33,
+          "times": 0.74,
           "shares_offered": 2352225.0,
-          "shares_bid": 778751.0,
+          "shares_bid": 1732466.0,
           "label": "Retail"
         },
         "total": {
-          "times": 0.08,
+          "times": 0.21,
           "shares_offered": 12937239.0,
-          "shares_bid": 1032889.0,
+          "shares_bid": 2654530.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 0.0,
-        "dii": 0.0,
+        "fii": 1.0,
+        "dii": 0.1,
         "mf": 0.0,
         "others": 0.02
       },
@@ -332,6 +627,17 @@
             "retail": 0.33,
             "total": 0.08
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.0,
+            "nii": 0.25,
+            "bnii": 0.22,
+            "snii": 0.33,
+            "retail": 0.74,
+            "total": 0.21
+          }
         }
       ]
     },
@@ -353,7 +659,7 @@
       "allotment_date": "2026-12-09",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 642.0,
@@ -375,39 +681,39 @@
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.11,
+          "times": 0.56,
           "shares_offered": 1280374.0,
-          "shares_bid": 143060.0,
+          "shares_bid": 722200.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.09,
+          "times": 0.48,
           "shares_offered": 853582.0,
-          "shares_bid": 77510.0,
+          "shares_bid": 405858.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.15,
+          "times": 0.74,
           "shares_offered": 426791.0,
-          "shares_bid": 65550.0,
+          "shares_bid": 316342.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.62,
+          "times": 1.77,
           "shares_offered": 853582.0,
-          "shares_bid": 531806.0,
+          "shares_bid": 1515079.0,
           "label": "Retail"
         },
         "employee": {
-          "times": 0.99,
+          "times": 1.56,
           "shares_offered": 34423.0,
-          "shares_bid": 34132.0,
+          "shares_bid": 53866.0,
           "label": "Employees"
         },
         "total": {
-          "times": 0.15,
+          "times": 0.48,
           "shares_offered": 4729125.0,
-          "shares_bid": 708998.0,
+          "shares_bid": 2291145.0,
           "label": "Total"
         }
       },
@@ -441,6 +747,18 @@
             "employee": 0.99,
             "total": 0.15
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.0,
+            "nii": 0.56,
+            "bnii": 0.48,
+            "snii": 0.74,
+            "retail": 1.77,
+            "employee": 1.56,
+            "total": 0.48
+          }
         }
       ]
     },
@@ -464,7 +782,7 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 7056676.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 473.0,
@@ -480,43 +798,43 @@
         "qib": {
           "times": 0.0,
           "shares_offered": 7056676.0,
-          "shares_bid": 434.0,
+          "shares_bid": 23684.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.07,
+          "times": 0.25,
           "shares_offered": 3528338.0,
-          "shares_bid": 253704.0,
+          "shares_bid": 898380.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.05,
+          "times": 0.22,
           "shares_offered": 2352226.0,
-          "shares_bid": 119877.0,
+          "shares_bid": 510632.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.11,
+          "times": 0.33,
           "shares_offered": 1176112.0,
-          "shares_bid": 133827.0,
+          "shares_bid": 387748.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.33,
+          "times": 0.74,
           "shares_offered": 2352225.0,
-          "shares_bid": 778751.0,
+          "shares_bid": 1731722.0,
           "label": "Retail"
         },
         "total": {
-          "times": 0.08,
+          "times": 0.21,
           "shares_offered": 12937239.0,
-          "shares_bid": 1032889.0,
+          "shares_bid": 2653786.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 0.0,
-        "dii": 0.0,
+        "fii": 1.0,
+        "dii": 0.1,
         "mf": 0.0,
         "others": 0.02
       },
@@ -542,6 +860,17 @@
             "retail": 0.33,
             "total": 0.08
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.0,
+            "nii": 0.25,
+            "bnii": 0.22,
+            "snii": 0.33,
+            "retail": 0.74,
+            "total": 0.21
+          }
         }
       ]
     },
@@ -563,14 +892,14 @@
       "allotment_date": "2026-12-09",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 175.0,
         "mf_demand_shares": 1562857,
         "lot_size": 85.0,
         "net_qib_shares": 11359743.0,
-        "qib_times": 0.24,
+        "qib_times": 0.34,
         "listing_price": null,
         "valid_demand_shares": null
       },
@@ -579,44 +908,44 @@
       "anchor_shares": 17039613.0,
       "subscription": {
         "qib": {
-          "times": 0.24,
+          "times": 0.34,
           "shares_offered": 11359743.0,
-          "shares_bid": 2771085.0,
+          "shares_bid": 3913995.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 0.01,
+          "times": 0.02,
           "shares_offered": 5679871.0,
-          "shares_bid": 31110.0,
+          "shares_bid": 100980.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 0.0,
+          "times": 0.01,
           "shares_offered": 3786581.0,
-          "shares_bid": 17510.0,
+          "shares_bid": 29240.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.01,
+          "times": 0.04,
           "shares_offered": 1893290.0,
-          "shares_bid": 13600.0,
+          "shares_bid": 71740.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 0.09,
+          "times": 0.23,
           "shares_offered": 3786581.0,
-          "shares_bid": 355640.0,
+          "shares_bid": 868105.0,
           "label": "Retail"
         },
         "total": {
-          "times": 0.15,
+          "times": 0.23,
           "shares_offered": 20826195.0,
-          "shares_bid": 3157835.0,
+          "shares_bid": 4883080.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 6.55,
+        "fii": 26.55,
         "dii": 0.0,
         "mf": 27.35,
         "others": 14.59
@@ -643,6 +972,17 @@
             "retail": 0.09,
             "total": 0.15
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 0.34,
+            "nii": 0.02,
+            "bnii": 0.01,
+            "snii": 0.04,
+            "retail": 0.23,
+            "total": 0.23
+          }
         }
       ]
     },
@@ -665,7 +1005,7 @@
       "allotment_date": "2026-12-09",
       "exchange": "NSE SME",
       "site_status": "open",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 114.0,
@@ -706,10 +1046,10 @@
       ],
       "effective": {
         "issue_price": 657.0,
-        "mf_demand_shares": 182953,
+        "mf_demand_shares": 178782648,
         "lot_size": 22.0,
         "net_qib_shares": 8590565.0,
-        "qib_times": 1.48,
+        "qib_times": 237.95,
         "listing_price": null,
         "valid_demand_shares": null
       },
@@ -718,53 +1058,53 @@
       "anchor_shares": 12885843.0,
       "subscription": {
         "qib": {
-          "times": 1.48,
+          "times": 237.95,
           "shares_offered": 8590565.0,
-          "shares_bid": 12682758.0,
+          "shares_bid": 2044129868.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 5.69,
+          "times": 65.9,
           "shares_offered": 6442922.0,
-          "shares_bid": 36690566.0,
+          "shares_bid": 424571950.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 5.59,
+          "times": 77.6,
           "shares_offered": 4295281.0,
-          "shares_bid": 23998766.0,
+          "shares_bid": 333324640.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 5.91,
+          "times": 42.49,
           "shares_offered": 2147641.0,
-          "shares_bid": 12691800.0,
+          "shares_bid": 91247310.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 1.43,
+          "times": 7.62,
           "shares_offered": 15033485.0,
-          "shares_bid": 21490722.0,
+          "shares_bid": 114549996.0,
           "label": "Retail"
         },
         "employee": {
-          "times": 1.51,
+          "times": 5.9,
           "shares_offered": 133779.0,
-          "shares_bid": 202004.0,
+          "shares_bid": 789162.0,
           "label": "Employees"
         },
         "total": {
-          "times": 2.35,
+          "times": 85.56,
           "shares_offered": 30200751.0,
-          "shares_bid": 71066050.0,
+          "shares_bid": 2584040976.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 766.75,
-        "dii": 0.55,
-        "mf": 12.02,
-        "others": 53.94
+        "fii": 47013.21,
+        "dii": 55313.06,
+        "mf": 11746.02,
+        "others": 20227.04
       },
       "subscription_history": [
         {
@@ -826,6 +1166,18 @@
             "employee": 1.51,
             "total": 2.35
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 237.95,
+            "nii": 65.9,
+            "bnii": 77.6,
+            "snii": 42.49,
+            "retail": 7.62,
+            "employee": 5.9,
+            "total": 85.56
+          }
         }
       ]
     },
@@ -850,46 +1202,46 @@
       "site_status": "open",
       "anchor_shares": 798400.0,
       "qib_shares_offered": 532800.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 90.0,
         "mf_demand_shares": null,
         "lot_size": 1600.0,
         "net_qib_shares": 532800.0,
-        "qib_times": 1.05,
+        "qib_times": 3.57,
         "listing_price": null,
         "valid_demand_shares": null
       },
       "subscription": {
         "qib": {
-          "times": 1.05,
+          "times": 3.57,
           "shares_offered": 532800.0,
-          "shares_bid": 556800.0,
+          "shares_bid": 1900800.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 9.08,
+          "times": 18.94,
           "shares_offered": 432000.0,
-          "shares_bid": 3923200.0,
+          "shares_bid": 8180800.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 11.76,
+          "times": 22.96,
           "shares_offered": 288000.0,
-          "shares_bid": 3385600.0,
+          "shares_bid": 6611200.0,
           "label": "bHNI"
         },
         "snii": {
-          "times": 3.73,
+          "times": 10.9,
           "shares_offered": 144000.0,
-          "shares_bid": 537600.0,
+          "shares_bid": 1569600.0,
           "label": "sHNI"
         },
         "total": {
-          "times": 3.6,
+          "times": 9.35,
           "shares_offered": 1921600.0,
-          "shares_bid": 6912000.0,
+          "shares_bid": 17966400.0,
           "label": "Total"
         }
       },
@@ -923,6 +1275,16 @@
             "snii": 3.73,
             "total": 3.6
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 3.57,
+            "nii": 18.94,
+            "bnii": 22.96,
+            "snii": 10.9,
+            "total": 9.35
+          }
         }
       ]
     },
@@ -949,10 +1311,10 @@
       "status": "open",
       "effective": {
         "issue_price": 657.0,
-        "mf_demand_shares": 182953,
+        "mf_demand_shares": 178782648,
         "lot_size": 22.0,
         "net_qib_shares": 8590565.0,
-        "qib_times": 1.48,
+        "qib_times": 237.95,
         "listing_price": null,
         "valid_demand_shares": null
       },
@@ -960,53 +1322,53 @@
       "anchor_shares": 12885843.0,
       "subscription": {
         "qib": {
-          "times": 1.48,
+          "times": 237.95,
           "shares_offered": 8590565.0,
-          "shares_bid": 12682758.0,
+          "shares_bid": 2044129868.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 5.69,
+          "times": 65.9,
           "shares_offered": 6442922.0,
-          "shares_bid": 36690566.0,
+          "shares_bid": 424571950.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 5.59,
+          "times": 77.6,
           "shares_offered": 4295281.0,
-          "shares_bid": 23998766.0,
+          "shares_bid": 333324640.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 5.91,
+          "times": 42.49,
           "shares_offered": 2147641.0,
-          "shares_bid": 12691800.0,
+          "shares_bid": 91247310.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 1.43,
+          "times": 7.62,
           "shares_offered": 15033485.0,
-          "shares_bid": 21490722.0,
+          "shares_bid": 114549996.0,
           "label": "Retail"
         },
         "employee": {
-          "times": 1.51,
+          "times": 5.9,
           "shares_offered": 133779.0,
-          "shares_bid": 202004.0,
+          "shares_bid": 789162.0,
           "label": "Employees"
         },
         "total": {
-          "times": 2.35,
+          "times": 85.56,
           "shares_offered": 30200751.0,
-          "shares_bid": 71066050.0,
+          "shares_bid": 2584040976.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 766.75,
-        "dii": 0.55,
-        "mf": 12.02,
-        "others": 53.94
+        "fii": 47013.21,
+        "dii": 55313.06,
+        "mf": 11746.02,
+        "others": 20227.04
       },
       "subscription_history": [
         {
@@ -1067,6 +1429,18 @@
             "retail": 1.43,
             "employee": 1.51,
             "total": 2.35
+          }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 237.95,
+            "nii": 65.9,
+            "bnii": 77.6,
+            "snii": 42.49,
+            "retail": 7.62,
+            "employee": 5.9,
+            "total": 85.56
           }
         }
       ]
@@ -1094,10 +1468,10 @@
       "status": "open",
       "effective": {
         "issue_price": 657.0,
-        "mf_demand_shares": 182953,
+        "mf_demand_shares": 178782648,
         "lot_size": 22.0,
         "net_qib_shares": 8590565.0,
-        "qib_times": 1.48,
+        "qib_times": 237.95,
         "listing_price": null,
         "valid_demand_shares": null
       },
@@ -1105,53 +1479,53 @@
       "anchor_shares": 12885843.0,
       "subscription": {
         "qib": {
-          "times": 1.48,
+          "times": 237.95,
           "shares_offered": 8590565.0,
-          "shares_bid": 12682758.0,
+          "shares_bid": 2044129868.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 5.69,
+          "times": 65.9,
           "shares_offered": 6442922.0,
-          "shares_bid": 36690566.0,
+          "shares_bid": 424571950.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 5.59,
+          "times": 77.6,
           "shares_offered": 4295281.0,
-          "shares_bid": 23998766.0,
+          "shares_bid": 333324640.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 5.91,
+          "times": 42.49,
           "shares_offered": 2147641.0,
-          "shares_bid": 12691800.0,
+          "shares_bid": 91247310.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 1.43,
+          "times": 7.62,
           "shares_offered": 15033485.0,
-          "shares_bid": 21490722.0,
+          "shares_bid": 114549996.0,
           "label": "Retail"
         },
         "employee": {
-          "times": 1.51,
+          "times": 5.9,
           "shares_offered": 133779.0,
-          "shares_bid": 202004.0,
+          "shares_bid": 789162.0,
           "label": "Employees"
         },
         "total": {
-          "times": 2.35,
+          "times": 85.56,
           "shares_offered": 30200751.0,
-          "shares_bid": 71066050.0,
+          "shares_bid": 2584040976.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 766.75,
-        "dii": 0.55,
-        "mf": 12.02,
-        "others": 53.94
+        "fii": 47013.21,
+        "dii": 55313.06,
+        "mf": 11746.02,
+        "others": 20227.04
       },
       "subscription_history": [
         {
@@ -1212,6 +1586,18 @@
             "retail": 1.43,
             "employee": 1.51,
             "total": 2.35
+          }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 237.95,
+            "nii": 65.9,
+            "bnii": 77.6,
+            "snii": 42.49,
+            "retail": 7.62,
+            "employee": 5.9,
+            "total": 85.56
           }
         }
       ]
@@ -1236,67 +1622,67 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 8590565.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "open",
       "effective": {
         "issue_price": 657.0,
-        "mf_demand_shares": 182953,
+        "mf_demand_shares": 178782648,
         "lot_size": 22.0,
         "net_qib_shares": 8590565.0,
-        "qib_times": 1.48,
+        "qib_times": 234.45,
         "listing_price": null,
         "valid_demand_shares": null
       },
       "anchor_shares": 12885843.0,
       "subscription": {
         "qib": {
-          "times": 1.48,
+          "times": 234.45,
           "shares_offered": 8590565.0,
-          "shares_bid": 12682758.0,
+          "shares_bid": 2014062908.0,
           "label": "QIBs"
         },
         "nii": {
-          "times": 5.69,
+          "times": 65.89,
           "shares_offered": 6442922.0,
-          "shares_bid": 36690566.0,
+          "shares_bid": 424501374.0,
           "label": "HNIs"
         },
         "bnii": {
-          "times": 5.59,
+          "times": 77.59,
           "shares_offered": 4295281.0,
-          "shares_bid": 23998766.0,
+          "shares_bid": 333286140.0,
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 5.91,
+          "times": 42.47,
           "shares_offered": 2147641.0,
-          "shares_bid": 12691800.0,
+          "shares_bid": 91215234.0,
           "label": "HNIs 2+"
         },
         "retail": {
-          "times": 1.43,
+          "times": 7.61,
           "shares_offered": 15033485.0,
-          "shares_bid": 21490722.0,
+          "shares_bid": 114428710.0,
           "label": "Retail"
         },
         "employee": {
-          "times": 1.51,
+          "times": 5.9,
           "shares_offered": 133779.0,
-          "shares_bid": 202004.0,
+          "shares_bid": 789162.0,
           "label": "Employees"
         },
         "total": {
-          "times": 2.35,
+          "times": 84.56,
           "shares_offered": 30200751.0,
-          "shares_bid": 71066050.0,
+          "shares_bid": 2553782154.0,
           "label": "Total"
         }
       },
       "qib_split_cr": {
-        "fii": 766.75,
-        "dii": 0.55,
-        "mf": 12.02,
-        "others": 53.94
+        "fii": 47013.21,
+        "dii": 53337.66,
+        "mf": 11746.02,
+        "others": 20227.04
       },
       "subscription_history": [
         {
@@ -1358,8 +1744,114 @@
             "employee": 1.51,
             "total": 2.35
           }
+        },
+        {
+          "at": "2026-12-07T15:58+05:30",
+          "times": {
+            "qib": 234.45,
+            "nii": 65.89,
+            "bnii": 77.59,
+            "snii": 42.47,
+            "retail": 7.61,
+            "employee": 5.9,
+            "total": 84.56
+          }
         }
       ]
+    },
+    "oravel-stays-oyo-tentative-date": {
+      "slug": "oravel-stays-oyo-tentative-date",
+      "first_seen": "2026-12-06T14:54+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd"
+      ],
+      "name": "Oravel Stays Ltd. (OYO) (Tentative Date)",
+      "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "listing_date": "2026-12-18",
+      "price_band_low": 12.0,
+      "price_band_high": 13.0,
+      "allotment_date": "2026-12-16",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-06T14:54+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 13.0,
+        "mf_demand_shares": null,
+        "lot_size": 1153.0,
+        "net_qib_shares": 1932115384.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 1153.0,
+      "qib_shares_offered": 1932115384.0
+    },
+    "oravel-stays-oyo": {
+      "slug": "oravel-stays-oyo",
+      "first_seen": "2026-12-07T15:58+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd"
+      ],
+      "name": "Oravel Stays Ltd. (OYO)",
+      "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "price_band_low": 12.0,
+      "price_band_high": 13.0,
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "listing_date": "2026-12-18",
+      "lot_size": 1153.0,
+      "allotment_date": "2026-12-16",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "qib_shares_offered": 1932115384.0,
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 13.0,
+        "mf_demand_shares": null,
+        "lot_size": 1153.0,
+        "net_qib_shares": 1932115384.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
+    },
+    "atomberg-technologies": {
+      "slug": "atomberg-technologies",
+      "first_seen": "2026-12-07T15:58+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1473/atomberg-technologies-ltd"
+      ],
+      "name": "Atomberg Technologies Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1473/atomberg-technologies-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-11",
+      "close_date": "2026-12-15",
+      "listing_date": "2026-12-18",
+      "price_band_low": 0.0,
+      "price_band_high": 0.0,
+      "allotment_date": "2026-12-16",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "last_seen": "2026-12-07T15:58+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 0.0,
+        "mf_demand_shares": null,
+        "lot_size": null,
+        "net_qib_shares": null,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      }
     },
     "lalbaba-engineering-tentative-dates": {
       "slug": "lalbaba-engineering-tentative-dates",
@@ -1374,22 +1866,24 @@
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
       "listing_date": "2026-12-17",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 400.0,
+      "price_band_high": 422.0,
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
       "last_seen": "2026-12-05T04:12+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 422.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 35.0,
+        "net_qib_shares": 11457344.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
+      },
+      "lot_size": 35.0,
+      "qib_shares_offered": 11457344.0
     },
     "social-worth-technologies-fibe-tentative-dates": {
       "slug": "social-worth-technologies-fibe-tentative-dates",
@@ -1404,22 +1898,24 @@
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
       "listing_date": "2026-12-17",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 170.0,
+      "price_band_high": 179.0,
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
       "last_seen": "2026-12-05T04:12+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 179.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 83.0,
+        "net_qib_shares": 39508188.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
+      },
+      "lot_size": 83.0,
+      "qib_shares_offered": 39508188.0
     },
     "lalbaba-engineering": {
       "slug": "lalbaba-engineering",
@@ -1434,22 +1930,24 @@
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
       "listing_date": "2026-12-17",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 400.0,
+      "price_band_high": 422.0,
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 422.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 35.0,
+        "net_qib_shares": 11457344.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
+      },
+      "lot_size": 35.0,
+      "qib_shares_offered": 11457344.0
     },
     "social-worth-technologies-fibe": {
       "slug": "social-worth-technologies-fibe",
@@ -1464,52 +1962,24 @@
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
       "listing_date": "2026-12-17",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 170.0,
+      "price_band_high": 179.0,
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 179.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 83.0,
+        "net_qib_shares": 39508188.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
-    },
-    "oravel-stays-oyo-tentative-date": {
-      "slug": "oravel-stays-oyo-tentative-date",
-      "first_seen": "2026-12-06T14:54+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd"
-      ],
-      "name": "Oravel Stays Ltd. (OYO) (Tentative Date)",
-      "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-10",
-      "close_date": "2026-12-14",
-      "listing_date": "2026-12-17",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
-      "allotment_date": "2026-12-15",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 0.0,
-        "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
+      },
+      "lot_size": 83.0,
+      "qib_shares_offered": 39508188.0
     },
     "aditya-creative-ornaments": {
       "slug": "aditya-creative-ornaments",
@@ -1530,7 +2000,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE SME",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 106.0,
@@ -1561,7 +2031,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 130.0,
@@ -1595,7 +2065,7 @@
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
       "qib_shares_offered": 16859995.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 351.0,
@@ -1626,7 +2096,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "BSE SME",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 81.0,
@@ -1695,7 +2165,7 @@
       "allotment_date": "2026-12-11",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 222.0,
@@ -1727,7 +2197,7 @@
       "allotment_date": "2026-12-11",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 240.0,
@@ -1765,142 +2235,13 @@
       },
       "anchor_shares": 1782000.0,
       "qib_shares_offered": 1197000.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 42.0,
         "mf_demand_shares": null,
         "lot_size": 3000.0,
         "net_qib_shares": 1197000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "shreyas-fabtech": {
-      "slug": "shreyas-fabtech",
-      "first_seen": "2026-11-30T15:59+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd"
-      ],
-      "name": "Shreyas Fabtech Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
-      "is_sme": true,
-      "exchange_tag": "NSE SME",
-      "price_band_low": 66.0,
-      "price_band_high": 70.0,
-      "open_date": "2026-12-07",
-      "close_date": "2026-12-09",
-      "listing_date": "2026-12-14",
-      "lot_size": 2000.0,
-      "allotment_date": "2026-12-10",
-      "exchange": "NSE SME (Emerge)",
-      "site_status": "upcoming",
-      "anchor_shares": 1638000.0,
-      "qib_shares_offered": 1092000.0,
-      "last_seen": "2026-12-06T14:54+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 70.0,
-        "mf_demand_shares": null,
-        "lot_size": 2000.0,
-        "net_qib_shares": 1092000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "gujarat-victory-forging": {
-      "slug": "gujarat-victory-forging",
-      "first_seen": "2026-12-01T23:32+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd"
-      ],
-      "name": "Gujarat Victory Forging Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-07",
-      "close_date": "2026-12-09",
-      "listing_date": "2026-12-14",
-      "price_band_low": 142.0,
-      "price_band_high": 152.0,
-      "allotment_date": "2026-12-10",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 152.0,
-        "mf_demand_shares": null,
-        "lot_size": 98.0,
-        "net_qib_shares": 3700000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 98.0,
-      "qib_shares_offered": 3700000.0,
-      "anchor_shares": 5550000.0
-    },
-    "yogiraj-powertech": {
-      "slug": "yogiraj-powertech",
-      "first_seen": "2026-12-02T18:44+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd"
-      ],
-      "name": "Yogiraj Powertech Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
-      "is_sme": true,
-      "exchange_tag": "NSE SME",
-      "price_band_low": 81.0,
-      "price_band_high": 81.0,
-      "open_date": "2026-12-07",
-      "close_date": "2026-12-09",
-      "listing_date": "2026-12-14",
-      "lot_size": 1600.0,
-      "allotment_date": "2026-12-10",
-      "exchange": "NSE SME",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-06T14:54+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 81.0,
-        "mf_demand_shares": null,
-        "lot_size": 1600.0,
-        "net_qib_shares": null,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      }
-    },
-    "cloud-interiors": {
-      "slug": "cloud-interiors",
-      "first_seen": "2026-12-02T18:44+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd"
-      ],
-      "name": "Cloud Interiors Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
-      "is_sme": true,
-      "exchange_tag": "BSE SME",
-      "price_band_low": 64.0,
-      "price_band_high": 66.0,
-      "open_date": "2026-12-07",
-      "close_date": "2026-12-09",
-      "listing_date": "2026-12-14",
-      "lot_size": 2000.0,
-      "allotment_date": "2026-12-10",
-      "exchange": "BSE SME",
-      "site_status": "upcoming",
-      "qib_shares_offered": 62000.0,
-      "last_seen": "2026-12-06T14:54+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 66.0,
-        "mf_demand_shares": null,
-        "lot_size": 2000.0,
-        "net_qib_shares": 62000.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
@@ -1925,7 +2266,7 @@
       "allotment_date": "2026-12-07",
       "exchange": "NSE,BSE",
       "site_status": "closed",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "closed",
       "gmp_history": [
         {
@@ -2117,7 +2458,7 @@
         "mf": 115.02,
         "others": 1518.15
       },
-      "final_captured_at": "2026-12-06T14:54+05:30"
+      "final_captured_at": "2026-12-07T15:58+05:30"
     },
     "swara-baby-products": {
       "slug": "swara-baby-products",
@@ -2137,7 +2478,7 @@
       "allotment_date": "2026-12-07",
       "exchange": "NSE,BSE",
       "site_status": "closed",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 111.0,
@@ -2338,7 +2679,7 @@
         "mf": 127.89,
         "others": 51.0
       },
-      "final_captured_at": "2026-12-06T14:54+05:30"
+      "final_captured_at": "2026-12-07T15:58+05:30"
     },
     "a-j-packaging": {
       "slug": "a-j-packaging",
@@ -2359,7 +2700,7 @@
       "allotment_date": "2026-12-04",
       "exchange": "NSE SME (Emerge)",
       "site_status": "closed",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "closed",
       "gmp_history": [
         {
@@ -2516,7 +2857,7 @@
       "final_qib_split_cr": {
         "fii": 0.0
       },
-      "final_captured_at": "2026-12-06T14:54+05:30"
+      "final_captured_at": "2026-12-07T15:58+05:30"
     },
     "matangi-rubber": {
       "slug": "matangi-rubber",
@@ -2539,7 +2880,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "qib_shares_offered": 1455401.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "closed",
       "gmp_history": [
         {
@@ -2718,7 +3059,7 @@
         "mf": 5.1,
         "others": 2260.64
       },
-      "final_captured_at": "2026-12-06T14:54+05:30"
+      "final_captured_at": "2026-12-07T15:58+05:30"
     },
     "airpro-technology-india": {
       "slug": "airpro-technology-india",
@@ -2740,7 +3081,7 @@
       "allotment_date": "2026-12-02",
       "exchange": "NSE SME",
       "site_status": "listed",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -3273,7 +3614,7 @@
       "exchange": "NSE,BSE",
       "site_status": "listed",
       "qib_shares_offered": 5666321.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -3513,7 +3854,7 @@
       "exchange": "NSE SME (Emerge)",
       "site_status": "listed",
       "qib_shares_offered": 66000.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -3726,7 +4067,7 @@
       "site_status": "listed",
       "anchor_shares": 1386000.0,
       "qib_shares_offered": 936000.0,
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "listed",
       "gmp_history": [
         {
@@ -3960,7 +4301,7 @@
       "allotment_date": "2026-11-25",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-06T14:54+05:30",
+      "last_seen": "2026-12-07T15:58+05:30",
       "status": "listed",
       "gmp_history": [
         {
