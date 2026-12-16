@@ -1,30 +1,298 @@
 {
-  "updated": "2026-12-16T20:17+05:30",
+  "updated": "2026-12-17T04:14+05:30",
   "source": "IPO Premium (www.ipopremium.in) + data/overrides.json",
   "health": {
-    "checked": "2026-12-16T20:17+05:30",
+    "checked": "2026-12-17T04:14+05:30",
     "ok": false,
     "problems": [
-      "Supreet Chemicals Ltd: upcoming but missing issue_price, lot_size",
-      "Krishna Buildspace Ltd: upcoming but missing issue_price, lot_size"
+      "Appl Containers Ltd.: open but missing qib_times",
+      "Carlsberg India Ltd. (Tentative Date): open but missing qib_times",
+      "Hotel Polo Towers Ltd ( Tentative Dates ): open but missing qib_times",
+      "Ujin Pharma Ltd: open but missing qib_times",
+      "Hotel Polo Towers Ltd: open but missing qib_times",
+      "Hotel Polo Towers Ltd (Tentative Price & Lot): open but missing qib_times",
+      "Carlsberg India Ltd.: open but missing qib_times"
     ],
     "counts": {
-      "open_main": 3,
-      "open_sme": 4,
-      "upcoming_main": 14,
-      "upcoming_sme": 4,
-      "closed_main": 7,
+      "open_main": 10,
+      "open_sme": 5,
+      "upcoming_main": 8,
+      "upcoming_sme": 3,
+      "closed_main": 3,
       "closed_sme": 1,
-      "listed_sme": 29,
-      "listed_main": 39
+      "listed_main": 43,
+      "listed_sme": 29
     },
     "list_pages_ok": 3,
     "list_rows": 30,
-    "details_ok": 63,
+    "details_ok": 64,
     "details_failed": [],
-    "refreshed_off_list": 33
+    "refreshed_off_list": 34
   },
   "ipos": {
+    "appl-containers": {
+      "slug": "appl-containers",
+      "first_seen": "2026-12-11T13:16+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd"
+      ],
+      "name": "Appl Containers Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "price_band_low": 774.0,
+      "price_band_high": 819.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "lot_size": 18.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "qib_shares_offered": 749000.0,
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 819.0,
+        "mf_demand_shares": null,
+        "lot_size": 18.0,
+        "net_qib_shares": 749000.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "anchor_shares": 1123500.0
+    },
+    "carlsberg-india-tentative-date": {
+      "slug": "carlsberg-india-tentative-date",
+      "first_seen": "2026-12-11T22:33+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd"
+      ],
+      "name": "Carlsberg India Ltd. (Tentative Date)",
+      "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band_low": 404.0,
+      "price_band_high": 425.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-12T13:18+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 425.0,
+        "mf_demand_shares": null,
+        "lot_size": 35.0,
+        "net_qib_shares": 17283779.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 35.0,
+      "qib_shares_offered": 17283779.0,
+      "anchor_shares": 25925665.0
+    },
+    "hotel-polo-towers-tentative-dates": {
+      "slug": "hotel-polo-towers-tentative-dates",
+      "first_seen": "2026-12-11T22:33+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
+      ],
+      "name": "Hotel Polo Towers Ltd ( Tentative Dates )",
+      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band_low": 255.0,
+      "price_band_high": 268.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-12T01:31+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 268.0,
+        "mf_demand_shares": null,
+        "lot_size": 55.0,
+        "net_qib_shares": 3119403.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 55.0,
+      "qib_shares_offered": 3119403.0,
+      "anchor_shares": 4679102.0
+    },
+    "ujin-pharma": {
+      "slug": "ujin-pharma",
+      "first_seen": "2026-12-12T01:31+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd"
+      ],
+      "name": "Ujin Pharma Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band_low": 145.0,
+      "price_band_high": 153.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 153.0,
+        "mf_demand_shares": null,
+        "lot_size": 90.0,
+        "net_qib_shares": 3830280.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 90.0,
+      "qib_shares_offered": 3830280.0,
+      "anchor_shares": 5745420.0
+    },
+    "hotel-polo-towers": {
+      "slug": "hotel-polo-towers",
+      "first_seen": "2026-12-12T13:18+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
+      ],
+      "name": "Hotel Polo Towers Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band_low": 255.0,
+      "price_band_high": 268.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 268.0,
+        "mf_demand_shares": null,
+        "lot_size": 55.0,
+        "net_qib_shares": 3119403.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 55.0,
+      "qib_shares_offered": 3119403.0,
+      "anchor_shares": 4679102.0
+    },
+    "hotel-polo-towers-tentative-price-lot": {
+      "slug": "hotel-polo-towers-tentative-price-lot",
+      "first_seen": "2026-12-12T21:30+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
+      ],
+      "name": "Hotel Polo Towers Ltd (Tentative Price & Lot)",
+      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "price_band_low": 255.0,
+      "price_band_high": 268.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "lot_size": 55.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-13T20:26+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 268.0,
+        "mf_demand_shares": null,
+        "lot_size": 55.0,
+        "net_qib_shares": 3119403.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 3119403.0,
+      "anchor_shares": 4679102.0
+    },
+    "carlsberg-india": {
+      "slug": "carlsberg-india",
+      "first_seen": "2026-12-12T21:30+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd"
+      ],
+      "name": "Carlsberg India Ltd.",
+      "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
+      "is_sme": false,
+      "exchange_tag": "Mainboard",
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "price_band_low": 404.0,
+      "price_band_high": 425.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE,BSE",
+      "site_status": "open",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 425.0,
+        "mf_demand_shares": null,
+        "lot_size": 35.0,
+        "net_qib_shares": 17283779.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "lot_size": 35.0,
+      "qib_shares_offered": 17283779.0,
+      "anchor_shares": 25925665.0
+    },
+    "harit-industries": {
+      "slug": "harit-industries",
+      "first_seen": "2026-12-14T21:47+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd"
+      ],
+      "name": "Harit Industries Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd",
+      "is_sme": true,
+      "exchange_tag": "NSE SME",
+      "price_band_low": 114.0,
+      "price_band_high": 120.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "listing_date": "2026-12-24",
+      "lot_size": 1200.0,
+      "allotment_date": "2026-12-22",
+      "exchange": "NSE SME (Emerge)",
+      "site_status": "open",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "open",
+      "effective": {
+        "issue_price": 120.0,
+        "mf_demand_shares": null,
+        "lot_size": 1200.0,
+        "net_qib_shares": 54000.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 54000.0
+    },
     "svatantra-microfin-tentative-date": {
       "slug": "svatantra-microfin-tentative-date",
       "first_seen": "2026-12-09T19:01+05:30",
@@ -85,19 +353,19 @@
         "retail": {
           "times": 0.12,
           "shares_offered": 66910454.0,
-          "shares_bid": 8055688.0,
+          "shares_bid": 8078808.0,
           "label": "Retail"
         },
         "employee": {
           "times": 0.4,
           "shares_offered": 1210000.0,
-          "shares_bid": 482392.0,
+          "shares_bid": 482664.0,
           "label": "Employees"
         },
         "total": {
           "times": 0.39,
           "shares_offered": 135030909.0,
-          "shares_bid": 53309960.0,
+          "shares_bid": 53333352.0,
           "label": "Total"
         }
       },
@@ -166,7 +434,7 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 11805557.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 72.0,
@@ -188,7 +456,7 @@
         "nii": {
           "times": 2.56,
           "shares_offered": 8854167.0,
-          "shares_bid": 22663264.0,
+          "shares_bid": 22669088.0,
           "label": "HNIs"
         },
         "bnii": {
@@ -198,21 +466,21 @@
           "label": "HNIs 10+"
         },
         "snii": {
-          "times": 0.93,
+          "times": 0.94,
           "shares_offered": 2951389.0,
-          "shares_bid": 2757872.0,
+          "shares_bid": 2763696.0,
           "label": "HNIs 2+"
         },
         "retail": {
           "times": 0.66,
           "shares_offered": 20659722.0,
-          "shares_bid": 13692432.0,
+          "shares_bid": 13732160.0,
           "label": "Retail"
         },
         "total": {
           "times": 1.1,
           "shares_offered": 41319446.0,
-          "shares_bid": 45250608.0,
+          "shares_bid": 45296160.0,
           "label": "Total"
         }
       },
@@ -255,6 +523,17 @@
             "retail": 0.66,
             "total": 1.1
           }
+        },
+        {
+          "at": "2026-12-17T04:14+05:30",
+          "times": {
+            "qib": 0.75,
+            "nii": 2.56,
+            "bnii": 3.37,
+            "snii": 0.94,
+            "retail": 0.66,
+            "total": 1.1
+          }
         }
       ]
     },
@@ -278,7 +557,7 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 38234546.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 110.0,
@@ -318,19 +597,19 @@
         "retail": {
           "times": 0.12,
           "shares_offered": 66910454.0,
-          "shares_bid": 8055552.0,
+          "shares_bid": 8078808.0,
           "label": "Retail"
         },
         "employee": {
           "times": 0.4,
           "shares_offered": 1210000.0,
-          "shares_bid": 482392.0,
+          "shares_bid": 482664.0,
           "label": "Employees"
         },
         "total": {
           "times": 0.39,
           "shares_offered": 135030909.0,
-          "shares_bid": 53309824.0,
+          "shares_bid": 53333352.0,
           "label": "Total"
         }
       },
@@ -398,7 +677,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "NSE SME (Emerge)",
       "site_status": "open",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 118.0,
@@ -508,7 +787,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "NSE SME (Emerge)",
       "site_status": "open",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 194.0,
@@ -548,7 +827,7 @@
         "total": {
           "times": 0.49,
           "shares_offered": 3561000.0,
-          "shares_bid": 1741200.0,
+          "shares_bid": 1742400.0,
           "label": "Total"
         }
       },
@@ -607,7 +886,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "BSE SME",
       "site_status": "open",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 77.0,
@@ -639,7 +918,7 @@
       "exchange": "BSE SME",
       "site_status": "open",
       "qib_shares_offered": 379200.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "open",
       "effective": {
         "issue_price": 100.0,
@@ -728,22 +1007,24 @@
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 134.0,
+      "price_band_high": 142.0,
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 142.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 105.0,
+        "net_qib_shares": 14084507.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
+      },
+      "lot_size": 105.0,
+      "qib_shares_offered": 14084507.0
     },
     "krishna-buildspace": {
       "slug": "krishna-buildspace",
@@ -758,22 +1039,24 @@
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
-      "price_band_low": 0.0,
-      "price_band_high": 0.0,
+      "price_band_low": 129.0,
+      "price_band_high": 136.0,
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 0.0,
+        "issue_price": 136.0,
         "mf_demand_shares": null,
-        "lot_size": null,
-        "net_qib_shares": null,
+        "lot_size": 110.0,
+        "net_qib_shares": 4950000.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
-      }
+      },
+      "lot_size": 110.0,
+      "qib_shares_offered": 4950000.0
     },
     "sagar-defence-engineering-tentative-date-lot-price": {
       "slug": "sagar-defence-engineering-tentative-date-lot-price",
@@ -785,12 +1068,12 @@
       "url": "https://www.ipopremium.in/view/ipo/1493/sagar-defence-engineering-ltd",
       "is_sme": false,
       "exchange_tag": "MAINBOARD",
-      "price_band_low": 92.0,
+      "price_band_low": 93.0,
       "price_band_high": 98.0,
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
-      "lot_size": 152.0,
+      "lot_size": 153.0,
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
@@ -799,8 +1082,41 @@
       "effective": {
         "issue_price": 98.0,
         "mf_demand_shares": null,
-        "lot_size": 152.0,
-        "net_qib_shares": null,
+        "lot_size": 153.0,
+        "net_qib_shares": 260758928.0,
+        "qib_times": null,
+        "listing_price": null,
+        "valid_demand_shares": null
+      },
+      "qib_shares_offered": 260758928.0
+    },
+    "sagar-defence-engineering": {
+      "slug": "sagar-defence-engineering",
+      "first_seen": "2026-12-17T04:14+05:30",
+      "sources": [
+        "https://www.ipopremium.in/view/ipo/1493/sagar-defence-engineering-ltd"
+      ],
+      "name": "Sagar Defence Engineering Ltd",
+      "url": "https://www.ipopremium.in/view/ipo/1493/sagar-defence-engineering-ltd",
+      "is_sme": false,
+      "exchange_tag": "MAINBOARD",
+      "price_band_low": 93.0,
+      "price_band_high": 98.0,
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-24",
+      "listing_date": "2026-12-30",
+      "lot_size": 153.0,
+      "allotment_date": "2026-12-28",
+      "exchange": "NSE,BSE",
+      "site_status": "upcoming",
+      "qib_shares_offered": 260758928.0,
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "upcoming",
+      "effective": {
+        "issue_price": 98.0,
+        "mf_demand_shares": null,
+        "lot_size": 153.0,
+        "net_qib_shares": 260758928.0,
         "qib_times": null,
         "listing_price": null,
         "valid_demand_shares": null
@@ -825,7 +1141,7 @@
       "allotment_date": "2026-12-24",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 280.0,
@@ -856,7 +1172,7 @@
       "allotment_date": "2026-12-24",
       "exchange": "NSE SME (Emerge)",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 108.0,
@@ -887,7 +1203,7 @@
       "allotment_date": "2026-12-24",
       "exchange": "BSE SME",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 72.0,
@@ -948,7 +1264,7 @@
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 145.0,
@@ -981,7 +1297,7 @@
       "exchange": "BSE SME",
       "site_status": "upcoming",
       "qib_shares_offered": 475200.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 75.0,
@@ -1014,7 +1330,7 @@
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
       "qib_shares_offered": 10204081.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 539.0,
@@ -1025,267 +1341,6 @@
         "listing_price": null,
         "valid_demand_shares": null
       }
-    },
-    "appl-containers": {
-      "slug": "appl-containers",
-      "first_seen": "2026-12-11T13:16+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd"
-      ],
-      "name": "Appl Containers Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "price_band_low": 774.0,
-      "price_band_high": 819.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "lot_size": 18.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "qib_shares_offered": 749000.0,
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 819.0,
-        "mf_demand_shares": null,
-        "lot_size": 18.0,
-        "net_qib_shares": 749000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "anchor_shares": 1123500.0
-    },
-    "carlsberg-india-tentative-date": {
-      "slug": "carlsberg-india-tentative-date",
-      "first_seen": "2026-12-11T22:33+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd"
-      ],
-      "name": "Carlsberg India Ltd. (Tentative Date)",
-      "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "price_band_low": 404.0,
-      "price_band_high": 425.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-12T13:18+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 425.0,
-        "mf_demand_shares": null,
-        "lot_size": 35.0,
-        "net_qib_shares": 43209444.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 35.0,
-      "qib_shares_offered": 43209444.0
-    },
-    "hotel-polo-towers-tentative-dates": {
-      "slug": "hotel-polo-towers-tentative-dates",
-      "first_seen": "2026-12-11T22:33+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
-      ],
-      "name": "Hotel Polo Towers Ltd ( Tentative Dates )",
-      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "price_band_low": 255.0,
-      "price_band_high": 268.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-12T01:31+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 268.0,
-        "mf_demand_shares": null,
-        "lot_size": 55.0,
-        "net_qib_shares": 3119403.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 55.0,
-      "qib_shares_offered": 3119403.0,
-      "anchor_shares": 4679102.0
-    },
-    "ujin-pharma": {
-      "slug": "ujin-pharma",
-      "first_seen": "2026-12-12T01:31+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd"
-      ],
-      "name": "Ujin Pharma Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1485/ujin-pharma-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "price_band_low": 145.0,
-      "price_band_high": 153.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 153.0,
-        "mf_demand_shares": null,
-        "lot_size": 90.0,
-        "net_qib_shares": 3830280.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 90.0,
-      "qib_shares_offered": 3830280.0,
-      "anchor_shares": 5745420.0
-    },
-    "hotel-polo-towers": {
-      "slug": "hotel-polo-towers",
-      "first_seen": "2026-12-12T13:18+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
-      ],
-      "name": "Hotel Polo Towers Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "price_band_low": 255.0,
-      "price_band_high": 268.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 268.0,
-        "mf_demand_shares": null,
-        "lot_size": 55.0,
-        "net_qib_shares": 3119403.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 55.0,
-      "qib_shares_offered": 3119403.0,
-      "anchor_shares": 4679102.0
-    },
-    "hotel-polo-towers-tentative-price-lot": {
-      "slug": "hotel-polo-towers-tentative-price-lot",
-      "first_seen": "2026-12-12T21:30+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd"
-      ],
-      "name": "Hotel Polo Towers Ltd (Tentative Price & Lot)",
-      "url": "https://www.ipopremium.in/view/ipo/1450/hotel-polo-towers-ltd",
-      "is_sme": false,
-      "exchange_tag": "MAINBOARD",
-      "price_band_low": 255.0,
-      "price_band_high": 268.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "lot_size": 55.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-13T20:26+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 268.0,
-        "mf_demand_shares": null,
-        "lot_size": 55.0,
-        "net_qib_shares": 3119403.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "qib_shares_offered": 3119403.0,
-      "anchor_shares": 4679102.0
-    },
-    "carlsberg-india": {
-      "slug": "carlsberg-india",
-      "first_seen": "2026-12-12T21:30+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd"
-      ],
-      "name": "Carlsberg India Ltd.",
-      "url": "https://www.ipopremium.in/view/ipo/1475/carlsberg-india-ltd",
-      "is_sme": false,
-      "exchange_tag": "Mainboard",
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "price_band_low": 404.0,
-      "price_band_high": 425.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE,BSE",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 425.0,
-        "mf_demand_shares": null,
-        "lot_size": 35.0,
-        "net_qib_shares": 43209444.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "lot_size": 35.0,
-      "qib_shares_offered": 43209444.0
-    },
-    "harit-industries": {
-      "slug": "harit-industries",
-      "first_seen": "2026-12-14T21:47+05:30",
-      "sources": [
-        "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd"
-      ],
-      "name": "Harit Industries Ltd",
-      "url": "https://www.ipopremium.in/view/ipo/1488/harit-industries-ltd",
-      "is_sme": true,
-      "exchange_tag": "NSE SME",
-      "price_band_low": 114.0,
-      "price_band_high": 120.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "listing_date": "2026-12-24",
-      "lot_size": 1200.0,
-      "allotment_date": "2026-12-22",
-      "exchange": "NSE SME (Emerge)",
-      "site_status": "upcoming",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "upcoming",
-      "effective": {
-        "issue_price": 120.0,
-        "mf_demand_shares": null,
-        "lot_size": 1200.0,
-        "net_qib_shares": 54000.0,
-        "qib_times": null,
-        "listing_price": null,
-        "valid_demand_shares": null
-      },
-      "qib_shares_offered": 54000.0
     },
     "oravel-stays-oyo-tentative-date": {
       "slug": "oravel-stays-oyo-tentative-date",
@@ -1482,7 +1537,7 @@
         "mf": 0.0,
         "others": 737.44
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "oravel-stays-oyo": {
       "slug": "oravel-stays-oyo",
@@ -1504,7 +1559,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "qib_shares_offered": 772846153.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 13.0,
@@ -1679,7 +1734,7 @@
         "mf": 0.0,
         "others": 737.44
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "atomberg-technologies": {
       "slug": "atomberg-technologies",
@@ -1699,7 +1754,7 @@
       "allotment_date": "2026-12-16",
       "exchange": "NSE,BSE",
       "site_status": "closed",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 127.0,
@@ -1876,7 +1931,7 @@
         "mf": 5800.21,
         "others": 13747.74
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "govindah-nutrition": {
       "slug": "govindah-nutrition",
@@ -1898,7 +1953,7 @@
       "exchange": "BSE SME",
       "site_status": "closed",
       "qib_shares_offered": 40800.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 178.0,
@@ -2017,7 +2072,7 @@
       },
       "final_net_qib_shares": 40800.0,
       "final_qib_split_cr": null,
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "lalbaba-engineering-tentative-dates": {
       "slug": "lalbaba-engineering-tentative-dates",
@@ -2038,7 +2093,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "last_seen": "2026-12-05T04:12+05:30",
-      "status": "closed",
+      "status": "listed",
       "effective": {
         "issue_price": 422.0,
         "mf_demand_shares": 36341232,
@@ -2197,7 +2252,7 @@
         "mf": 1533.6,
         "others": 5248.17
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "social-worth-technologies-fibe-tentative-dates": {
       "slug": "social-worth-technologies-fibe-tentative-dates",
@@ -2218,7 +2273,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "last_seen": "2026-12-05T04:12+05:30",
-      "status": "closed",
+      "status": "listed",
       "effective": {
         "issue_price": 179.0,
         "mf_demand_shares": 25117318,
@@ -2394,7 +2449,7 @@
         "mf": 449.6,
         "others": 654.18
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "lalbaba-engineering": {
       "slug": "lalbaba-engineering",
@@ -2414,8 +2469,8 @@
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "closed",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "closed",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "listed",
       "effective": {
         "issue_price": 422.0,
         "mf_demand_shares": 36341232,
@@ -2574,7 +2629,7 @@
         "mf": 1533.6,
         "others": 5248.17
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "social-worth-technologies-fibe": {
       "slug": "social-worth-technologies-fibe",
@@ -2594,8 +2649,8 @@
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "closed",
-      "last_seen": "2026-12-16T20:17+05:30",
-      "status": "closed",
+      "last_seen": "2026-12-17T04:14+05:30",
+      "status": "listed",
       "effective": {
         "issue_price": 179.0,
         "mf_demand_shares": 25117318,
@@ -2771,7 +2826,7 @@
         "mf": 449.6,
         "others": 654.18
       },
-      "final_captured_at": "2026-12-16T20:17+05:30"
+      "final_captured_at": "2026-12-17T04:14+05:30"
     },
     "aditya-creative-ornaments": {
       "slug": "aditya-creative-ornaments",
@@ -2792,7 +2847,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE SME",
       "site_status": "listed",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 105.8,
@@ -2955,7 +3010,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 129.6,
@@ -3162,7 +3217,7 @@
       "exchange": "NSE,BSE",
       "site_status": "listed",
       "qib_shares_offered": 6743998.0,
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 351.0,
@@ -3349,7 +3404,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "BSE SME",
       "site_status": "listed",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 81.0,
@@ -3580,7 +3635,7 @@
       "allotment_date": "2026-12-11",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-16T20:17+05:30",
+      "last_seen": "2026-12-17T04:14+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 222.0,
