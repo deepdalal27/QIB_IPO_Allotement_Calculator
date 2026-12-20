@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T12:22+05:30",
+  "updated": "2026-12-20T12:29+05:30",
   "source": "IPO Premium (www.ipopremium.in) + data/overrides.json",
   "health": {
-    "checked": "2026-12-19T12:22+05:30",
+    "checked": "2026-12-20T12:29+05:30",
     "ok": false,
     "problems": [
       "NDR InvIT Trust (InvIT): open but missing qib_times",
@@ -22,9 +22,9 @@
     },
     "list_pages_ok": 3,
     "list_rows": 30,
-    "details_ok": 65,
+    "details_ok": 63,
     "details_failed": [],
-    "refreshed_off_list": 35
+    "refreshed_off_list": 33
   },
   "ipos": {
     "anjali-labtech-tentative-date": {
@@ -156,7 +156,7 @@
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
         "issue_price": 145.0,
@@ -184,8 +184,8 @@
       "url": "https://www.ipopremium.in/view/ipo/1487/apar-advertisers-ltd",
       "is_sme": true,
       "exchange_tag": "BSE SME",
-      "price_band_low": 77.5,
-      "price_band_high": 77.5,
+      "price_band_low": 76.0,
+      "price_band_high": 76.0,
       "open_date": "2026-12-18",
       "close_date": "2026-12-22",
       "listing_date": "2026-12-28",
@@ -194,10 +194,10 @@
       "exchange": "BSE SME",
       "site_status": "open",
       "qib_shares_offered": 475200.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
-        "issue_price": 77.5,
+        "issue_price": 76.0,
         "mf_demand_shares": null,
         "lot_size": 1600.0,
         "net_qib_shares": 475200.0,
@@ -281,8 +281,8 @@
       "url": "https://www.ipopremium.in/view/ipo/1477/anjali-labtech-ltd",
       "is_sme": false,
       "exchange_tag": "MAINBOARD",
-      "price_band_low": 814.0,
-      "price_band_high": 814.0,
+      "price_band_low": 805.0,
+      "price_band_high": 805.0,
       "open_date": "2026-12-18",
       "close_date": "2026-12-22",
       "listing_date": "2026-12-28",
@@ -291,10 +291,10 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 4081634.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
-        "issue_price": 814.0,
+        "issue_price": 805.0,
         "mf_demand_shares": null,
         "lot_size": 27.0,
         "net_qib_shares": 4081634.0,
@@ -393,8 +393,8 @@
       "url": "https://www.ipopremium.in/view/ipo/1484/appl-containers-ltd",
       "is_sme": false,
       "exchange_tag": "Mainboard",
-      "price_band_low": 843.0,
-      "price_band_high": 843.0,
+      "price_band_low": 846.0,
+      "price_band_high": 846.0,
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
       "listing_date": "2026-12-24",
@@ -403,10 +403,10 @@
       "exchange": "NSE,BSE",
       "site_status": "open",
       "qib_shares_offered": 749000.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
-        "issue_price": 843.0,
+        "issue_price": 846.0,
         "mf_demand_shares": null,
         "lot_size": 18.0,
         "net_qib_shares": 749000.0,
@@ -831,15 +831,15 @@
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
       "listing_date": "2026-12-24",
-      "price_band_low": 158.5,
-      "price_band_high": 158.5,
+      "price_band_low": 159.0,
+      "price_band_high": 159.0,
       "allotment_date": "2026-12-22",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
-        "issue_price": 158.5,
+        "issue_price": 159.0,
         "mf_demand_shares": null,
         "lot_size": 90.0,
         "net_qib_shares": 3830280.0,
@@ -981,7 +981,7 @@
       "allotment_date": "2026-12-22",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
         "issue_price": 268.0,
@@ -1266,16 +1266,16 @@
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
       "listing_date": "2026-12-24",
-      "price_band_low": 516.0,
-      "price_band_high": 516.0,
+      "price_band_low": 515.0,
+      "price_band_high": 515.0,
       "allotment_date": "2026-12-22",
       "exchange": "NSE,BSE",
       "site_status": "open",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
-        "issue_price": 516.0,
-        "mf_demand_shares": 942829,
+        "issue_price": 515.0,
+        "mf_demand_shares": 944660,
         "lot_size": 35.0,
         "net_qib_shares": 17283779.0,
         "qib_times": 0.28,
@@ -1417,7 +1417,7 @@
       "allotment_date": "2026-12-22",
       "exchange": "NSE SME (Emerge)",
       "site_status": "open",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "open",
       "effective": {
         "issue_price": 121.0,
@@ -1546,7 +1546,7 @@
       "allotment_date": "2025-12-31",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 280.0,
@@ -1571,15 +1571,15 @@
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
-      "price_band_low": 149.5,
-      "price_band_high": 149.5,
+      "price_band_low": 152.0,
+      "price_band_high": 152.0,
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 149.5,
+        "issue_price": 152.0,
         "mf_demand_shares": null,
         "lot_size": 105.0,
         "net_qib_shares": 14084507.0,
@@ -1608,7 +1608,7 @@
       "allotment_date": "2026-12-28",
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 143.0,
@@ -1664,8 +1664,8 @@
       "url": "https://www.ipopremium.in/view/ipo/1493/sagar-defence-engineering-ltd",
       "is_sme": false,
       "exchange_tag": "MAINBOARD",
-      "price_band_low": 106.0,
-      "price_band_high": 106.0,
+      "price_band_low": 102.5,
+      "price_band_high": 102.5,
       "open_date": "2026-12-22",
       "close_date": "2026-12-24",
       "listing_date": "2026-12-30",
@@ -1674,10 +1674,10 @@
       "exchange": "NSE,BSE",
       "site_status": "upcoming",
       "qib_shares_offered": 260758928.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 106.0,
+        "issue_price": 102.5,
         "mf_demand_shares": null,
         "lot_size": 153.0,
         "net_qib_shares": 260758928.0,
@@ -1705,7 +1705,7 @@
       "allotment_date": "2026-12-28",
       "exchange": "BSE SME",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 84.0,
@@ -1727,8 +1727,8 @@
       "url": "https://www.ipopremium.in/view/ipo/1490/ecofuel-systems-ltd",
       "is_sme": true,
       "exchange_tag": "NSE SME",
-      "price_band_low": 108.0,
-      "price_band_high": 108.0,
+      "price_band_low": 113.0,
+      "price_band_high": 113.0,
       "open_date": "2026-12-21",
       "close_date": "2026-12-23",
       "listing_date": "2026-12-29",
@@ -1736,10 +1736,10 @@
       "allotment_date": "2026-12-24",
       "exchange": "NSE SME (Emerge)",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
-        "issue_price": 108.0,
+        "issue_price": 113.0,
         "mf_demand_shares": null,
         "lot_size": 1200.0,
         "net_qib_shares": 58800.0,
@@ -1768,7 +1768,7 @@
       "allotment_date": "2026-12-24",
       "exchange": "BSE SME",
       "site_status": "upcoming",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "upcoming",
       "effective": {
         "issue_price": 72.0,
@@ -2024,7 +2024,7 @@
         "mf": 676.49,
         "others": 82.44
       },
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "sillverton-industries": {
       "slug": "sillverton-industries",
@@ -2046,7 +2046,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "qib_shares_offered": 11805557.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 74.0,
@@ -2259,7 +2259,7 @@
         "mf": 45.0,
         "others": 134.51
       },
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "svatantra-microfin": {
       "slug": "svatantra-microfin",
@@ -2281,7 +2281,7 @@
       "exchange": "NSE,BSE",
       "site_status": "closed",
       "qib_shares_offered": 38234546.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 111.5,
@@ -2504,7 +2504,7 @@
         "mf": 676.49,
         "others": 82.44
       },
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "alps-digital-devices": {
       "slug": "alps-digital-devices",
@@ -2525,7 +2525,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "NSE SME (Emerge)",
       "site_status": "closed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 120.0,
@@ -2681,7 +2681,7 @@
       "final_qib_split_cr": {
         "fii": 18.12
       },
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "dasra-healthcare": {
       "slug": "dasra-healthcare",
@@ -2702,7 +2702,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "NSE SME (Emerge)",
       "site_status": "closed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 196.0,
@@ -2847,7 +2847,7 @@
       "final_qib_split_cr": {
         "fii": 0.73
       },
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "meta-tech-ventures": {
       "slug": "meta-tech-ventures",
@@ -2868,7 +2868,7 @@
       "allotment_date": "2026-12-18",
       "exchange": "BSE SME",
       "site_status": "closed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 81.0,
@@ -2900,7 +2900,7 @@
       "exchange": "BSE SME",
       "site_status": "closed",
       "qib_shares_offered": 379200.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "closed",
       "effective": {
         "issue_price": 100.0,
@@ -3039,7 +3039,7 @@
       },
       "final_net_qib_shares": 379200.0,
       "final_qib_split_cr": null,
-      "final_captured_at": "2026-12-19T12:22+05:30"
+      "final_captured_at": "2026-12-20T12:29+05:30"
     },
     "oravel-stays-oyo-tentative-date": {
       "slug": "oravel-stays-oyo-tentative-date",
@@ -3266,7 +3266,7 @@
       "exchange": "NSE,BSE",
       "site_status": "listed",
       "qib_shares_offered": 772846153.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 13.0,
@@ -3469,7 +3469,7 @@
       "allotment_date": "2026-12-16",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 127.0,
@@ -3676,7 +3676,7 @@
       "exchange": "BSE SME",
       "site_status": "listed",
       "qib_shares_offered": 40800.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 178.0,
@@ -4215,7 +4215,7 @@
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 422.0,
@@ -4403,7 +4403,7 @@
       "allotment_date": "2026-12-15",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 176.9,
@@ -4609,7 +4609,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE SME",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 105.8,
@@ -4772,7 +4772,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "NSE,BSE",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 129.6,
@@ -4979,7 +4979,7 @@
       "exchange": "NSE,BSE",
       "site_status": "listed",
       "qib_shares_offered": 6743998.0,
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 351.0,
@@ -5166,7 +5166,7 @@
       "allotment_date": "2026-12-14",
       "exchange": "BSE SME",
       "site_status": "listed",
-      "last_seen": "2026-12-19T12:22+05:30",
+      "last_seen": "2026-12-20T12:29+05:30",
       "status": "listed",
       "effective": {
         "issue_price": 81.0,
